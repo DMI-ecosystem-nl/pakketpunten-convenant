@@ -3,8 +3,8 @@
   "metadata": {
     "gemeente": "Nederland",
     "slug": "nederland",
-    "generated_at": "2026-12-21T10:28:34.032673Z",
-    "total_points": 21444,
+    "generated_at": "2026-12-21T11:52:26.847056Z",
+    "total_points": 21434,
     "providers": [
       "Amazon",
       "Budbee",
@@ -28,13 +28,13 @@
     "provider_stats": {
       "Amazon": 1030,
       "DeBuren": 604,
-      "DHL": 4594,
+      "DHL": 4583,
       "DPD": 2234,
       "PostNL": 5074,
-      "VintedGo": 2514,
+      "VintedGo": 2516,
       "GLS": 978,
       "FedEx": 2492,
-      "InPost": 1586,
+      "InPost": 1585,
       "Budbee": 148,
       "ViaTim": 190
     }
@@ -21469,38 +21469,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.5408852,
-          52.0591259
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Intertoys Oosterheem",
-        "straatNaam": "Florence Nightingalelaan",
-        "straatNr": "281",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 52.0591259,
-        "longitude": 4.5408852,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "12:00 - 17:30",
-          "di": "09:00 - 17:30",
-          "wo": "09:00 - 17:30",
-          "do": "09:00 - 17:30",
-          "vr": "09:00 - 17:30",
-          "za": "09:00 - 17:00",
-          "zo": "gesloten"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.5159274858081515,
           52.0507041811906
         ]
@@ -25283,38 +25251,6 @@
       },
       "properties": {
         "type": "pakketpunt",
-        "locatieNaam": "Phone Style",
-        "straatNaam": "Picassopassage",
-        "straatNr": "1",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 51.9527785,
-        "longitude": 4.5845195,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "12:00 - 18:00",
-          "di": "10:00 - 18:00",
-          "wo": "10:00 - 18:00",
-          "do": "10:00 - 18:00",
-          "vr": "10:00 - 18:00",
-          "za": "10:00 - 18:00",
-          "zo": "gesloten"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.5845195,
-          51.9527785
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
         "locatieNaam": "Pakketautomaat Picassopassage",
         "straatNaam": "Picassopassage",
         "straatNr": "38",
@@ -25333,6 +25269,38 @@
           "vr": "07:00 - 22:00",
           "za": "07:00 - 22:00",
           "zo": "07:00 - 22:00"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.5845195,
+          51.9527785
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Phone Style",
+        "straatNaam": "Picassopassage",
+        "straatNr": "1",
+        "vervoerder": "DHL",
+        "puntType": "parcelShop",
+        "bezettingsgraad": 50,
+        "latitude": 51.9527785,
+        "longitude": 4.5845195,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "12:00 - 18:00",
+          "di": "10:00 - 18:00",
+          "wo": "10:00 - 18:00",
+          "do": "10:00 - 18:00",
+          "vr": "10:00 - 18:00",
+          "za": "10:00 - 18:00",
+          "zo": "gesloten"
         }
       }
     },
@@ -52745,7 +52713,7 @@
           "ma": "08:45 - 18:00",
           "di": "08:45 - 18:00",
           "wo": "08:45 - 18:00",
-          "do": "08:45 - 18:00",
+          "do": "08:45 - 16:00",
           "vr": "08:45 - 18:00",
           "za": "08:45 - 17:00",
           "zo": "11:00 - 16:00"
@@ -59181,38 +59149,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.179925,
-          52.086284
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Pakketautomaat UMC Utrecht",
-        "straatNaam": "Heidelberglaan",
-        "straatNr": "100",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 52.086284,
-        "longitude": 5.179925,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "06:00 - 21:00",
-          "di": "06:00 - 21:00",
-          "wo": "06:00 - 21:00",
-          "do": "06:00 - 21:00",
-          "vr": "06:00 - 21:00",
-          "za": "06:00 - 21:00",
-          "zo": "06:00 - 21:00"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.1399019,
           52.0830115
         ]
@@ -59237,6 +59173,38 @@
           "vr": "08:00 - 18:00",
           "za": "gesloten",
           "zo": "gesloten"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.179925,
+          52.086284
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Pakketautomaat UMC Utrecht",
+        "straatNaam": "Heidelberglaan",
+        "straatNr": "100",
+        "vervoerder": "DHL",
+        "puntType": "packStation",
+        "bezettingsgraad": 50,
+        "latitude": 52.086284,
+        "longitude": 5.179925,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "06:00 - 21:00",
+          "di": "06:00 - 21:00",
+          "wo": "06:00 - 21:00",
+          "do": "06:00 - 21:00",
+          "vr": "06:00 - 21:00",
+          "za": "06:00 - 21:00",
+          "zo": "06:00 - 21:00"
         }
       }
     },
@@ -80317,38 +80285,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.645713904042717,
-          52.030036447270014
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Pakketautomaat GAMMA Ede",
-        "straatNaam": "Lorentzstraat",
-        "straatNr": "3",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 52.030036447270014,
-        "longitude": 5.645713904042717,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "00:00 - 23:59",
-          "di": "00:00 - 23:59",
-          "wo": "00:00 - 23:59",
-          "do": "00:00 - 23:59",
-          "vr": "00:00 - 23:59",
-          "za": "00:00 - 23:59",
-          "zo": "00:00 - 23:59"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.653069496154785,
           52.03546905517578
         ]
@@ -86499,38 +86435,6 @@
         "bezettingsgraad": 50,
         "latitude": 51.4542048,
         "longitude": 4.6427568,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "00:00 - 23:59",
-          "di": "00:00 - 23:59",
-          "wo": "00:00 - 23:59",
-          "do": "00:00 - 23:59",
-          "vr": "00:00 - 23:59",
-          "za": "00:00 - 23:59",
-          "zo": "00:00 - 23:59"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.6620738,
-          51.4708942
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Pakketautomaat AH Zundert",
-        "straatNaam": "Molenstraat",
-        "straatNr": "58",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 51.4708942,
-        "longitude": 4.6620738,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": {
@@ -115901,20 +115805,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.80614123,
-          52.87317268
+          5.80610299,
+          52.87323216
         ]
       },
       "properties": {
         "type": "pakketpunt",
         "locatieNaam": "Echten | Hoofdweg | Tankstation Bakker | Pakketautomaat",
-        "straatNaam": "Hoofdweg 30",
+        "straatNaam": "Hoofdweg",
         "straatNr": "30A",
         "vervoerder": "DeBuren",
         "puntType": "Buitenkluis",
         "bezettingsgraad": 50,
-        "latitude": 52.87317268,
-        "longitude": 5.80614123,
+        "latitude": 52.87323216,
+        "longitude": 5.80610299,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -124264,7 +124168,7 @@
         "openingstijden": {
           "ma": "09:00 - 18:00",
           "di": "gesloten",
-          "wo": "09:00 - 20:00",
+          "wo": "09:00 - 13:00",
           "do": "gesloten",
           "vr": "09:00 - 16:30",
           "za": "gesloten",
@@ -135686,38 +135590,6 @@
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.7401677,
-          50.8856454
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "DeBuren Locker 24-7 Esso Meersen",
-        "straatNaam": "Maastrichterweg",
-        "straatNr": "12",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 50.8856454,
-        "longitude": 5.7401677,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "00:00 - 23:59",
-          "di": "00:00 - 23:59",
-          "wo": "00:00 - 23:59",
-          "do": "00:00 - 23:59",
-          "vr": "00:00 - 23:59",
-          "za": "00:00 - 23:59",
-          "zo": "00:00 - 23:59"
-        }
       }
     },
     {
@@ -155677,38 +155549,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.74373,
-          51.573302
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Hubo van Hees Breda",
-        "straatNaam": "Heuvelplein",
-        "straatNr": "273",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 51.573302,
-        "longitude": 4.74373,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "10:00 - 18:00",
-          "di": "09:00 - 18:00",
-          "wo": "09:00 - 18:00",
-          "do": "09:00 - 16:00",
-          "vr": "09:00 - 18:00",
-          "za": "09:00 - 17:00",
-          "zo": "gesloten"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.7466945,
           51.5747446
         ]
@@ -156149,6 +155989,38 @@
           "vr": "09:30 - 17:30",
           "za": "09:00 - 17:00",
           "zo": "11:00 - 17:00"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7233289,
+          51.6135771
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Annie s Cadeaushop",
+        "straatNaam": "Kesterenlaan",
+        "straatNr": "158",
+        "vervoerder": "DHL",
+        "puntType": "parcelShop",
+        "bezettingsgraad": 50,
+        "latitude": 51.6135771,
+        "longitude": 4.7233289,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "08:30 - 17:30",
+          "di": "08:30 - 17:30",
+          "wo": "08:30 - 17:30",
+          "do": "08:30 - 17:30",
+          "vr": "08:30 - 17:30",
+          "za": "08:00 - 12:00",
+          "zo": "gesloten"
         }
       }
     },
@@ -169955,8 +169827,8 @@
       },
       "properties": {
         "type": "pakketpunt",
-        "locatieNaam": "Second Style",
-        "straatNaam": "Medemblikkerweg 6c",
+        "locatieNaam": "AS Archive",
+        "straatNaam": "Westrak 80h",
         "straatNr": "",
         "vervoerder": "VintedGo",
         "puntType": "parcel_shop",
@@ -170709,38 +170581,6 @@
           "vr": "09:00 - 12:30, 13:00 - 17:30",
           "za": "09:00 - 13:00",
           "zo": "gesloten"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.4654996,
-          51.5802821
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "DeBuren Locker 24-7 Tankstat. Klav",
-        "straatNaam": "Vaccaweg",
-        "straatNr": "2",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 51.5802821,
-        "longitude": 4.4654996,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "00:00 - 23:59",
-          "di": "00:00 - 23:59",
-          "wo": "00:00 - 23:59",
-          "do": "00:00 - 23:59",
-          "vr": "00:00 - 23:59",
-          "za": "00:00 - 23:59",
-          "zo": "00:00 - 23:59"
         }
       }
     },
@@ -184781,30 +184621,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.50116,
-          52.46151
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "TOTAL BINNENMARS",
-        "straatNaam": "Dorpsstraat 35",
-        "straatNr": "",
-        "vervoerder": "InPost",
-        "puntType": "servicepunt",
-        "bezettingsgraad": 50,
-        "latitude": 52.46151,
-        "longitude": 6.50116,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.62696,
           52.41235
         ]
@@ -192325,38 +192141,6 @@
           "vr": "00:00 - 23:59",
           "za": "00:00 - 23:59",
           "zo": "00:00 - 23:59"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.4055071,
-          51.4199373
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Intertoys Veldhoven",
-        "straatNaam": "Meent",
-        "straatNr": "19",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 51.4199373,
-        "longitude": 5.4055071,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "11:00 - 18:00",
-          "di": "09:30 - 18:00",
-          "wo": "09:30 - 18:00",
-          "do": "09:30 - 18:00",
-          "vr": "09:30 - 20:00",
-          "za": "09:30 - 17:00",
-          "zo": "gesloten"
         }
       }
     },
@@ -229133,6 +228917,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.0350191,
+          52.2369374
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Kringloop T' Vosje",
+        "straatNaam": "Hoofdstraat 152",
+        "straatNr": "",
+        "vervoerder": "VintedGo",
+        "puntType": "locker",
+        "bezettingsgraad": 50,
+        "latitude": 52.2369374,
+        "longitude": 7.0350191,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.0331104,
           52.2398732
         ]
@@ -260969,7 +260777,7 @@
           "ma": "07:00 - 20:00",
           "di": "07:00 - 20:00",
           "wo": "07:00 - 20:00",
-          "do": "07:00 - 20:00",
+          "do": "07:00 - 18:00",
           "vr": "07:00 - 20:00",
           "za": "08:00 - 20:00",
           "zo": "07:00 - 20:00"
@@ -278671,7 +278479,7 @@
         "canDropoff": true,
         "openingstijden": {
           "ma": "08:30 - 18:00",
-          "di": "08:30 - 16:00",
+          "di": "08:30 - 18:00",
           "wo": "08:30 - 18:00",
           "do": "08:30 - 18:00",
           "vr": "08:30 - 18:00",
@@ -282675,11 +282483,11 @@
       },
       "properties": {
         "type": "pakketpunt",
-        "locatieNaam": "DHL Pakketpunt Alkmaar balie",
+        "locatieNaam": "Pakketautomaat DHL Alkmaar",
         "straatNaam": "Berenkoog",
-        "straatNr": "48",
+        "straatNr": "48-Kast",
         "vervoerder": "DHL",
-        "puntType": "parcelShop",
+        "puntType": "packStation",
         "bezettingsgraad": 50,
         "latitude": 52.653217,
         "longitude": 4.789612,
@@ -282707,11 +282515,11 @@
       },
       "properties": {
         "type": "pakketpunt",
-        "locatieNaam": "Pakketautomaat DHL Alkmaar",
+        "locatieNaam": "DHL Pakketpunt Alkmaar balie",
         "straatNaam": "Berenkoog",
-        "straatNr": "48-Kast",
+        "straatNr": "48",
         "vervoerder": "DHL",
-        "puntType": "packStation",
+        "puntType": "parcelShop",
         "bezettingsgraad": 50,
         "latitude": 52.653217,
         "longitude": 4.789612,
@@ -285949,6 +285757,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.650778126528228,
+          52.434269122546475
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "DHL Pakketpunt Velserbroek",
+        "straatNaam": "Mandenmakerstraat",
+        "straatNr": "2-4",
+        "vervoerder": "DHL",
+        "puntType": "parcelShop",
+        "bezettingsgraad": 50,
+        "latitude": 52.434269122546475,
+        "longitude": 4.650778126528228,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "10:00 - 14:00, 17:00 - 20:00",
+          "di": "10:00 - 14:00, 17:00 - 20:00",
+          "wo": "10:00 - 14:00, 17:00 - 20:00",
+          "do": "10:00 - 14:00, 17:00 - 20:00",
+          "vr": "10:00 - 14:00, 17:00 - 20:00",
+          "za": "10:00 - 14:00, 17:00 - 18:00",
+          "zo": "gesloten"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.5925781,
           52.4578885
         ]
@@ -286421,38 +286261,6 @@
           "vr": "00:00 - 23:59",
           "za": "00:00 - 23:59",
           "zo": "00:00 - 23:59"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.650778126528228,
-          52.434269122546475
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "DHL Pakketpunt Velserbroek",
-        "straatNaam": "Mandenmakerstraat",
-        "straatNr": "2-4",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 52.434269122546475,
-        "longitude": 4.650778126528228,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "10:00 - 14:00, 17:00 - 20:00",
-          "di": "10:00 - 14:00, 17:00 - 20:00",
-          "wo": "10:00 - 14:00, 17:00 - 20:00",
-          "do": "10:00 - 14:00, 17:00 - 20:00",
-          "vr": "10:00 - 14:00, 17:00 - 20:00",
-          "za": "10:00 - 14:00, 17:00 - 18:00",
-          "zo": "gesloten"
         }
       }
     },
@@ -296357,38 +296165,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.467293540053021,
-          51.44090697139485
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Pakketautomaat PSV Eindhoven",
-        "straatNaam": "Frederiklaan",
-        "straatNr": "10-VC/75",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 51.44090697139485,
-        "longitude": 5.467293540053021,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "00:00 - 23:59",
-          "di": "00:00 - 23:59",
-          "wo": "00:00 - 23:59",
-          "do": "00:00 - 23:59",
-          "vr": "00:00 - 23:59",
-          "za": "00:00 - 23:59",
-          "zo": "00:00 - 23:59"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.4859926,
           51.4233358
         ]
@@ -303637,38 +303413,6 @@
           "vr": "00:00 - 23:59",
           "za": "00:00 - 23:59",
           "zo": "00:00 - 23:59"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.643729423028634,
-          53.347090172257275
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Buitengewoon dichtbij",
-        "straatNaam": "Grachtstraat",
-        "straatNr": "19-a",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 53.347090172257275,
-        "longitude": 6.643729423028634,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "gesloten",
-          "di": "09:00 - 12:00, 12:30 - 17:00",
-          "wo": "09:00 - 12:00, 12:30 - 17:00",
-          "do": "09:00 - 12:00, 12:30 - 17:00",
-          "vr": "09:00 - 12:00, 12:30 - 17:00",
-          "za": "09:00 - 12:00, 12:30 - 17:00",
-          "zo": "gesloten"
         }
       }
     },
@@ -334827,6 +334571,30 @@
         "bezettingsgraad": 50,
         "latitude": 52.1212821,
         "longitude": 5.2834736,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3053785,
+          52.1802735
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Kallista Beauty",
+        "straatNaam": "Steenhoffstraat 53",
+        "straatNr": "",
+        "vervoerder": "VintedGo",
+        "puntType": "parcel_shop",
+        "bezettingsgraad": 50,
+        "latitude": 52.1802735,
+        "longitude": 5.3053785,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -366349,6 +366117,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.826435,
+          52.355865
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "RD Telecom",
+        "straatNaam": "Sierplein",
+        "straatNr": "39",
+        "vervoerder": "DHL",
+        "puntType": "parcelShop",
+        "bezettingsgraad": 50,
+        "latitude": 52.355865,
+        "longitude": 4.826435,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "11:30 - 18:00",
+          "di": "11:30 - 18:00",
+          "wo": "11:30 - 18:00",
+          "do": "11:30 - 18:00",
+          "vr": "11:30 - 18:00",
+          "za": "11:30 - 18:00",
+          "zo": "12:00 - 18:00"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.9000616,
           52.3705864
         ]
@@ -368549,38 +368349,6 @@
           "vr": "00:00 - 23:59",
           "za": "00:00 - 23:59",
           "zo": "00:00 - 23:59"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.826435,
-          52.355865
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "RD Telecom",
-        "straatNaam": "Sierplein",
-        "straatNr": "39",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 52.355865,
-        "longitude": 4.826435,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "11:30 - 18:00",
-          "di": "11:30 - 18:00",
-          "wo": "11:30 - 18:00",
-          "do": "11:30 - 18:00",
-          "vr": "11:30 - 18:00",
-          "za": "11:30 - 18:00",
-          "zo": "12:00 - 18:00"
         }
       }
     },
@@ -395817,7 +395585,7 @@
           "ma": "gesloten",
           "di": "09:00 - 17:00",
           "wo": "09:00 - 17:00",
-          "do": "09:00 - 17:00",
+          "do": "09:00 - 12:00",
           "vr": "09:00 - 17:00",
           "za": "09:00 - 16:00",
           "zo": "gesloten"
@@ -416478,9 +416246,9 @@
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": {
-          "ma": "09:00 - 18:00",
-          "di": "09:00 - 18:00",
-          "wo": "09:00 - 18:00",
+          "ma": "09:00 - 17:00",
+          "di": "09:00 - 17:00",
+          "wo": "09:00 - 17:00",
           "do": "09:00 - 18:00",
           "vr": "09:00 - 18:00",
           "za": "09:00 - 13:00",
@@ -421613,38 +421381,6 @@
           "vr": "10:00 - 17:00",
           "za": "10:00 - 17:00",
           "zo": "12:00 - 17:00"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.053249545019515,
-          52.01546282550283
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Pakketautomaat GAMMA IJsselstein",
-        "straatNaam": "Van Leeuwenhoekweg",
-        "straatNr": "3",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 52.01546282550283,
-        "longitude": 5.053249545019515,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "00:00 - 23:59",
-          "di": "00:00 - 23:59",
-          "wo": "00:00 - 23:59",
-          "do": "00:00 - 23:59",
-          "vr": "00:00 - 23:59",
-          "za": "00:00 - 23:59",
-          "zo": "00:00 - 23:59"
         }
       }
     },
@@ -453286,7 +453022,7 @@
         "type": "Point",
         "coordinates": [
           7.03746,
-          53.14248
+          53.14247
         ]
       },
       "properties": {
@@ -453297,7 +453033,7 @@
         "vervoerder": "InPost",
         "puntType": "servicepunt",
         "bezettingsgraad": 50,
-        "latitude": 53.14248,
+        "latitude": 53.14247,
         "longitude": 7.03746,
         "canPickup": true,
         "canDropoff": true,
@@ -475889,7 +475625,7 @@
           "ma": "08:15 - 17:00",
           "di": "08:15 - 17:00",
           "wo": "08:15 - 17:00",
-          "do": "08:15 - 17:00",
+          "do": "08:15 - 13:00",
           "vr": "08:15 - 17:00",
           "za": "08:00 - 16:00",
           "zo": "gesloten"
@@ -513501,38 +513237,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.0680307,
-          50.8590568
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Jassys",
-        "straatNaam": "Kruisstraat",
-        "straatNr": "1",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 50.8590568,
-        "longitude": 6.0680307,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "gesloten",
-          "di": "10:00 - 17:00",
-          "wo": "10:00 - 17:00",
-          "do": "10:00 - 17:00",
-          "vr": "10:00 - 17:00",
-          "za": "10:00 - 15:00",
-          "zo": "gesloten"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.067497968852303,
           50.863958993402996
         ]
@@ -535637,38 +535341,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.647807,
-          52.379404
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "DA Drogisterij van den Brand",
-        "straatNaam": "Amsterdamstraat",
-        "straatNr": "25",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 52.379404,
-        "longitude": 4.647807,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "11:00 - 17:30",
-          "di": "10:00 - 17:30",
-          "wo": "10:00 - 17:30",
-          "do": "10:00 - 17:30",
-          "vr": "10:00 - 17:30",
-          "za": "10:00 - 16:30",
-          "zo": "gesloten"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.637075,
           52.400895
         ]
@@ -538045,6 +537717,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.4283934,
+          52.0193458
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Pakketautomaat PLUS Zondag",
+        "straatNaam": "Hazelaarplein",
+        "straatNr": "1",
+        "vervoerder": "DHL",
+        "puntType": "packStation",
+        "bezettingsgraad": 50,
+        "latitude": 52.0193458,
+        "longitude": 4.4283934,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "00:00 - 23:59",
+          "di": "00:00 - 23:59",
+          "wo": "00:00 - 23:59",
+          "do": "00:00 - 23:59",
+          "vr": "00:00 - 23:59",
+          "za": "00:00 - 23:59",
+          "zo": "00:00 - 23:59"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.399728339674549,
           51.99648331248763
         ]
@@ -538197,38 +537901,6 @@
           "vr": "09:30 - 21:00",
           "za": "09:00 - 17:30",
           "zo": "10:00 - 17:00"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.4283934,
-          52.0193458
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Pakketautomaat PLUS Zondag",
-        "straatNaam": "Hazelaarplein",
-        "straatNr": "1",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 52.0193458,
-        "longitude": 4.4283934,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "00:00 - 23:59",
-          "di": "00:00 - 23:59",
-          "wo": "00:00 - 23:59",
-          "do": "00:00 - 23:59",
-          "vr": "00:00 - 23:59",
-          "za": "00:00 - 23:59",
-          "zo": "00:00 - 23:59"
         }
       }
     },

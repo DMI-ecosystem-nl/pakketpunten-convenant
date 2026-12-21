@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:28:32.704286Z",
+  "generated_at": "2026-12-21T11:52:25.540760Z",
   "total_municipalities": 342,
   "successful": 342,
   "failed": 0,
@@ -8,77 +8,77 @@
       "successful_municipalities": 342,
       "failed_municipalities": 0,
       "total_points": 1030,
-      "latest_update": "2026-12-21T10:28:32.701925Z",
+      "latest_update": "2026-12-21T11:52:25.538290Z",
       "overall_success_rate": 100.0
     },
     "Budbee": {
       "successful_municipalities": 342,
       "failed_municipalities": 0,
       "total_points": 148,
-      "latest_update": "2026-12-21T10:28:32.701925Z",
+      "latest_update": "2026-12-21T11:52:25.538290Z",
       "overall_success_rate": 100.0
     },
     "DHL": {
       "successful_municipalities": 342,
       "failed_municipalities": 0,
-      "total_points": 4594,
-      "latest_update": "2026-12-21T10:28:32.701925Z",
+      "total_points": 4583,
+      "latest_update": "2026-12-21T11:52:25.538290Z",
       "overall_success_rate": 100.0
     },
     "DPD": {
       "successful_municipalities": 342,
       "failed_municipalities": 0,
       "total_points": 2234,
-      "latest_update": "2026-12-21T10:28:32.701925Z",
+      "latest_update": "2026-12-21T11:52:25.538290Z",
       "overall_success_rate": 100.0
     },
     "DeBuren": {
       "successful_municipalities": 342,
       "failed_municipalities": 0,
       "total_points": 604,
-      "latest_update": "2026-12-21T10:28:32.701925Z",
+      "latest_update": "2026-12-21T11:52:25.538290Z",
       "overall_success_rate": 100.0
     },
     "FedEx": {
       "successful_municipalities": 342,
       "failed_municipalities": 0,
       "total_points": 2492,
-      "latest_update": "2026-12-21T10:28:32.701925Z",
+      "latest_update": "2026-12-21T11:52:25.538290Z",
       "overall_success_rate": 100.0
     },
     "GLS": {
       "successful_municipalities": 342,
       "failed_municipalities": 0,
       "total_points": 978,
-      "latest_update": "2026-12-21T10:28:32.701925Z",
+      "latest_update": "2026-12-21T11:52:25.538290Z",
       "overall_success_rate": 100.0
     },
     "InPost": {
       "successful_municipalities": 342,
       "failed_municipalities": 0,
-      "total_points": 1586,
-      "latest_update": "2026-12-21T10:28:32.701925Z",
+      "total_points": 1585,
+      "latest_update": "2026-12-21T11:52:25.538290Z",
       "overall_success_rate": 100.0
     },
     "PostNL": {
       "successful_municipalities": 342,
       "failed_municipalities": 0,
       "total_points": 5074,
-      "latest_update": "2026-12-21T10:28:32.701925Z",
+      "latest_update": "2026-12-21T11:52:25.538290Z",
       "overall_success_rate": 100.0
     },
     "ViaTim": {
       "successful_municipalities": 342,
       "failed_municipalities": 0,
       "total_points": 190,
-      "latest_update": "2026-12-21T10:28:32.701925Z",
+      "latest_update": "2026-12-21T11:52:25.538290Z",
       "overall_success_rate": 100.0
     },
     "VintedGo": {
       "successful_municipalities": 342,
       "failed_municipalities": 0,
-      "total_points": 2514,
-      "latest_update": "2026-12-21T10:28:32.701925Z",
+      "total_points": 2516,
+      "latest_update": "2026-12-21T11:52:25.538290Z",
       "overall_success_rate": 100.0
     }
   },
@@ -146,7 +146,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:58:18.310194Z"
+      "generated_at": "2026-12-21T11:22:11.413552Z"
     },
     {
       "gemeente": "Aalsmeer",
@@ -211,7 +211,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:58:23.404090Z"
+      "generated_at": "2026-12-21T11:22:16.877867Z"
     },
     {
       "gemeente": "Aalten",
@@ -276,7 +276,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:58:28.826091Z"
+      "generated_at": "2026-12-21T11:22:23.003598Z"
     },
     {
       "gemeente": "Achtkarspelen",
@@ -341,7 +341,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:58:34.123805Z"
+      "generated_at": "2026-12-21T11:22:28.261562Z"
     },
     {
       "gemeente": "Alblasserdam",
@@ -406,7 +406,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:58:38.937919Z"
+      "generated_at": "2026-12-21T11:22:33.675897Z"
     },
     {
       "gemeente": "Albrandswaard",
@@ -471,7 +471,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:58:44.379921Z"
+      "generated_at": "2026-12-21T11:22:38.908250Z"
     },
     {
       "gemeente": "Alkmaar",
@@ -536,7 +536,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:58:50.338750Z"
+      "generated_at": "2026-12-21T11:22:44.954048Z"
     },
     {
       "gemeente": "Almelo",
@@ -601,7 +601,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:58:55.238163Z"
+      "generated_at": "2026-12-21T11:22:49.902117Z"
     },
     {
       "gemeente": "Almere",
@@ -666,7 +666,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:59:00.257147Z"
+      "generated_at": "2026-12-21T11:22:55.551597Z"
     },
     {
       "gemeente": "Alphen aan den Rijn",
@@ -731,7 +731,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:59:06.053136Z"
+      "generated_at": "2026-12-21T11:23:00.933846Z"
     },
     {
       "gemeente": "Alphen-Chaam",
@@ -796,7 +796,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:59:11.676969Z"
+      "generated_at": "2026-12-21T11:23:06.459573Z"
     },
     {
       "gemeente": "Altena",
@@ -861,7 +861,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:59:17.148081Z"
+      "generated_at": "2026-12-21T11:23:12.410994Z"
     },
     {
       "gemeente": "Ameland",
@@ -926,7 +926,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:59:22.458948Z"
+      "generated_at": "2026-12-21T11:23:17.616224Z"
     },
     {
       "gemeente": "Amersfoort",
@@ -991,7 +991,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:59:27.356112Z"
+      "generated_at": "2026-12-21T11:23:23.183415Z"
     },
     {
       "gemeente": "Amstelveen",
@@ -1056,7 +1056,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:59:32.295425Z"
+      "generated_at": "2026-12-21T11:23:28.444702Z"
     },
     {
       "gemeente": "Amsterdam",
@@ -1121,7 +1121,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:59:38.451300Z"
+      "generated_at": "2026-12-21T11:23:34.453888Z"
     },
     {
       "gemeente": "Apeldoorn",
@@ -1186,7 +1186,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:59:43.375555Z"
+      "generated_at": "2026-12-21T11:23:40.323790Z"
     },
     {
       "gemeente": "Arnhem",
@@ -1251,7 +1251,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:59:49.039865Z"
+      "generated_at": "2026-12-21T11:23:45.663538Z"
     },
     {
       "gemeente": "Assen",
@@ -1316,7 +1316,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:59:53.822505Z"
+      "generated_at": "2026-12-21T11:23:50.815300Z"
     },
     {
       "gemeente": "Asten",
@@ -1381,7 +1381,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T09:59:59.044365Z"
+      "generated_at": "2026-12-21T11:23:55.902138Z"
     },
     {
       "gemeente": "Baarle-Nassau",
@@ -1446,7 +1446,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:00:05.539343Z"
+      "generated_at": "2026-12-21T11:24:01.196511Z"
     },
     {
       "gemeente": "Baarn",
@@ -1511,7 +1511,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:00:10.875646Z"
+      "generated_at": "2026-12-21T11:24:06.192598Z"
     },
     {
       "gemeente": "Barendrecht",
@@ -1576,7 +1576,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:00:15.920102Z"
+      "generated_at": "2026-12-21T11:24:11.157039Z"
     },
     {
       "gemeente": "Barneveld",
@@ -1641,7 +1641,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:00:21.550473Z"
+      "generated_at": "2026-12-21T11:24:16.845147Z"
     },
     {
       "gemeente": "Beek",
@@ -1706,7 +1706,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:00:26.473106Z"
+      "generated_at": "2026-12-21T11:24:22.243568Z"
     },
     {
       "gemeente": "Beekdaelen",
@@ -1771,7 +1771,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:00:31.945374Z"
+      "generated_at": "2026-12-21T11:24:27.707960Z"
     },
     {
       "gemeente": "Beesel",
@@ -1836,7 +1836,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:00:36.752500Z"
+      "generated_at": "2026-12-21T11:24:32.408317Z"
     },
     {
       "gemeente": "Berg en Dal",
@@ -1901,7 +1901,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:00:41.650314Z"
+      "generated_at": "2026-12-21T11:24:37.375939Z"
     },
     {
       "gemeente": "Bergeijk",
@@ -1966,7 +1966,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:00:46.442088Z"
+      "generated_at": "2026-12-21T11:24:42.369309Z"
     },
     {
       "gemeente": "Bergen (L.)",
@@ -2031,7 +2031,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:00:51.319507Z"
+      "generated_at": "2026-12-21T11:24:47.161332Z"
     },
     {
       "gemeente": "Bergen (NH.)",
@@ -2096,7 +2096,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:00:56.147026Z"
+      "generated_at": "2026-12-21T11:24:52.027276Z"
     },
     {
       "gemeente": "Bergen op Zoom",
@@ -2161,7 +2161,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:01:01.459342Z"
+      "generated_at": "2026-12-21T11:24:57.004494Z"
     },
     {
       "gemeente": "Berkelland",
@@ -2226,7 +2226,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:01:06.825590Z"
+      "generated_at": "2026-12-21T11:25:02.884661Z"
     },
     {
       "gemeente": "Bernheze",
@@ -2291,7 +2291,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:01:11.748767Z"
+      "generated_at": "2026-12-21T11:25:07.961062Z"
     },
     {
       "gemeente": "Best",
@@ -2356,7 +2356,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:01:16.495346Z"
+      "generated_at": "2026-12-21T11:25:13.164397Z"
     },
     {
       "gemeente": "Beuningen",
@@ -2421,7 +2421,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:01:21.864564Z"
+      "generated_at": "2026-12-21T11:25:18.674665Z"
     },
     {
       "gemeente": "Beverwijk",
@@ -2486,7 +2486,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:01:27.181822Z"
+      "generated_at": "2026-12-21T11:25:24.047819Z"
     },
     {
       "gemeente": "Bladel",
@@ -2551,7 +2551,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:01:32.085319Z"
+      "generated_at": "2026-12-21T11:25:29.355443Z"
     },
     {
       "gemeente": "Blaricum",
@@ -2616,7 +2616,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:01:37.216298Z"
+      "generated_at": "2026-12-21T11:25:34.341559Z"
     },
     {
       "gemeente": "Bloemendaal",
@@ -2681,7 +2681,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:01:42.964474Z"
+      "generated_at": "2026-12-21T11:25:39.156087Z"
     },
     {
       "gemeente": "Bodegraven-Reeuwijk",
@@ -2746,7 +2746,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:01:47.821738Z"
+      "generated_at": "2026-12-21T11:25:44.064748Z"
     },
     {
       "gemeente": "Boekel",
@@ -2811,7 +2811,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:01:53.375716Z"
+      "generated_at": "2026-12-21T11:25:49.543396Z"
     },
     {
       "gemeente": "Borger-Odoorn",
@@ -2876,7 +2876,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:01:59.185889Z"
+      "generated_at": "2026-12-21T11:25:54.494259Z"
     },
     {
       "gemeente": "Borne",
@@ -2941,7 +2941,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:02:04.608526Z"
+      "generated_at": "2026-12-21T11:25:59.407183Z"
     },
     {
       "gemeente": "Borsele",
@@ -3006,7 +3006,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:02:09.809175Z"
+      "generated_at": "2026-12-21T11:26:05.115942Z"
     },
     {
       "gemeente": "Boxtel",
@@ -3071,14 +3071,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:02:14.760567Z"
+      "generated_at": "2026-12-21T11:26:10.679056Z"
     },
     {
       "gemeente": "Breda",
       "slug": "breda",
       "success": true,
       "count": 208,
-      "file_size_kb": 148.2607421875,
+      "file_size_kb": 148.2666015625,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -3136,7 +3136,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:02:20.157307Z"
+      "generated_at": "2026-12-21T11:26:16.321751Z"
     },
     {
       "gemeente": "Bronckhorst",
@@ -3201,7 +3201,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:02:25.213369Z"
+      "generated_at": "2026-12-21T11:26:21.708803Z"
     },
     {
       "gemeente": "Brummen",
@@ -3266,7 +3266,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:02:30.956804Z"
+      "generated_at": "2026-12-21T11:26:26.764275Z"
     },
     {
       "gemeente": "Brunssum",
@@ -3331,7 +3331,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:02:35.970063Z"
+      "generated_at": "2026-12-21T11:26:31.922738Z"
     },
     {
       "gemeente": "Bunnik",
@@ -3396,7 +3396,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:02:41.042127Z"
+      "generated_at": "2026-12-21T11:26:37.763049Z"
     },
     {
       "gemeente": "Bunschoten",
@@ -3461,7 +3461,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:02:46.437838Z"
+      "generated_at": "2026-12-21T11:26:42.825766Z"
     },
     {
       "gemeente": "Buren",
@@ -3526,7 +3526,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:02:51.620638Z"
+      "generated_at": "2026-12-21T11:26:48.174127Z"
     },
     {
       "gemeente": "Capelle aan den IJssel",
@@ -3591,7 +3591,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:02:56.684737Z"
+      "generated_at": "2026-12-21T11:26:53.761407Z"
     },
     {
       "gemeente": "Castricum",
@@ -3656,7 +3656,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:03:02.275680Z"
+      "generated_at": "2026-12-21T11:26:59.251239Z"
     },
     {
       "gemeente": "Coevorden",
@@ -3721,7 +3721,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:03:07.428707Z"
+      "generated_at": "2026-12-21T11:27:05.071076Z"
     },
     {
       "gemeente": "Cranendonck",
@@ -3786,7 +3786,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:03:12.941087Z"
+      "generated_at": "2026-12-21T11:27:10.254273Z"
     },
     {
       "gemeente": "Culemborg",
@@ -3851,7 +3851,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:03:18.732769Z"
+      "generated_at": "2026-12-21T11:27:15.497353Z"
     },
     {
       "gemeente": "Dalfsen",
@@ -3916,7 +3916,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:03:23.730455Z"
+      "generated_at": "2026-12-21T11:27:21.122245Z"
     },
     {
       "gemeente": "Dantumadiel",
@@ -3981,7 +3981,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:03:28.993980Z"
+      "generated_at": "2026-12-21T11:27:26.803760Z"
     },
     {
       "gemeente": "De Bilt",
@@ -4046,14 +4046,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:03:34.301946Z"
+      "generated_at": "2026-12-21T11:27:31.992561Z"
     },
     {
       "gemeente": "De Fryske Marren",
       "slug": "de-fryske-marren",
       "success": true,
       "count": 95,
-      "file_size_kb": 121.7646484375,
+      "file_size_kb": 121.76171875,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -4111,7 +4111,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:03:39.962862Z"
+      "generated_at": "2026-12-21T11:27:37.268111Z"
     },
     {
       "gemeente": "De Ronde Venen",
@@ -4176,7 +4176,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:03:45.431954Z"
+      "generated_at": "2026-12-21T11:27:42.910245Z"
     },
     {
       "gemeente": "De Wolden",
@@ -4241,7 +4241,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:03:50.166338Z"
+      "generated_at": "2026-12-21T11:27:48.252756Z"
     },
     {
       "gemeente": "Delft",
@@ -4306,7 +4306,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:03:55.658371Z"
+      "generated_at": "2026-12-21T11:27:53.689682Z"
     },
     {
       "gemeente": "Den Haag",
@@ -4371,7 +4371,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:04:01.069235Z"
+      "generated_at": "2026-12-21T11:27:59.253555Z"
     },
     {
       "gemeente": "Den Helder",
@@ -4436,7 +4436,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:04:05.884124Z"
+      "generated_at": "2026-12-21T11:28:05.431708Z"
     },
     {
       "gemeente": "Deurne",
@@ -4501,7 +4501,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:04:10.877237Z"
+      "generated_at": "2026-12-21T11:28:10.468551Z"
     },
     {
       "gemeente": "Deventer",
@@ -4566,7 +4566,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:04:15.630781Z"
+      "generated_at": "2026-12-21T11:28:15.519649Z"
     },
     {
       "gemeente": "Diemen",
@@ -4631,7 +4631,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:04:20.641574Z"
+      "generated_at": "2026-12-21T11:28:20.323931Z"
     },
     {
       "gemeente": "Dijk en Waard",
@@ -4696,7 +4696,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:04:25.513158Z"
+      "generated_at": "2026-12-21T11:28:25.553947Z"
     },
     {
       "gemeente": "Dinkelland",
@@ -4761,7 +4761,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:04:31.243260Z"
+      "generated_at": "2026-12-21T11:28:31.061728Z"
     },
     {
       "gemeente": "Doesburg",
@@ -4826,7 +4826,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:04:36.284954Z"
+      "generated_at": "2026-12-21T11:28:35.735461Z"
     },
     {
       "gemeente": "Doetinchem",
@@ -4891,7 +4891,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:04:41.124795Z"
+      "generated_at": "2026-12-21T11:28:40.731933Z"
     },
     {
       "gemeente": "Dongen",
@@ -4956,7 +4956,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:04:46.242373Z"
+      "generated_at": "2026-12-21T11:28:45.975238Z"
     },
     {
       "gemeente": "Dordrecht",
@@ -5021,7 +5021,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:04:51.904184Z"
+      "generated_at": "2026-12-21T11:28:51.819135Z"
     },
     {
       "gemeente": "Drechterland",
@@ -5086,7 +5086,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:04:56.920045Z"
+      "generated_at": "2026-12-21T11:28:57.144395Z"
     },
     {
       "gemeente": "Drimmelen",
@@ -5151,7 +5151,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:05:02.080482Z"
+      "generated_at": "2026-12-21T11:29:02.752831Z"
     },
     {
       "gemeente": "Dronten",
@@ -5216,7 +5216,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:05:07.831263Z"
+      "generated_at": "2026-12-21T11:29:07.870543Z"
     },
     {
       "gemeente": "Druten",
@@ -5281,7 +5281,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:05:12.810518Z"
+      "generated_at": "2026-12-21T11:29:12.640921Z"
     },
     {
       "gemeente": "Duiven",
@@ -5346,7 +5346,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:05:18.373861Z"
+      "generated_at": "2026-12-21T11:29:17.513141Z"
     },
     {
       "gemeente": "Echt-Susteren",
@@ -5411,7 +5411,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:05:23.637035Z"
+      "generated_at": "2026-12-21T11:29:22.969240Z"
     },
     {
       "gemeente": "Edam-Volendam",
@@ -5476,14 +5476,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:05:28.482132Z"
+      "generated_at": "2026-12-21T11:29:27.906685Z"
     },
     {
       "gemeente": "Ede",
       "slug": "ede",
       "success": true,
-      "count": 110,
-      "file_size_kb": 104.7998046875,
+      "count": 109,
+      "file_size_kb": 104.2666015625,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -5497,7 +5497,7 @@
         },
         "DHL": {
           "success": true,
-          "count": 30,
+          "count": 29,
           "error": null
         },
         "DPD": {
@@ -5541,7 +5541,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:05:33.491260Z"
+      "generated_at": "2026-12-21T11:29:34.126764Z"
     },
     {
       "gemeente": "Eemnes",
@@ -5606,14 +5606,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:05:39.017566Z"
+      "generated_at": "2026-12-21T11:29:38.946411Z"
     },
     {
       "gemeente": "Eemsdelta",
       "slug": "eemsdelta",
       "success": true,
-      "count": 96,
-      "file_size_kb": 106.5224609375,
+      "count": 95,
+      "file_size_kb": 105.9189453125,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -5627,7 +5627,7 @@
         },
         "DHL": {
           "success": true,
-          "count": 19,
+          "count": 18,
           "error": null
         },
         "DPD": {
@@ -5671,7 +5671,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:05:44.778229Z"
+      "generated_at": "2026-12-21T11:29:44.938778Z"
     },
     {
       "gemeente": "Eersel",
@@ -5736,7 +5736,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:05:50.198676Z"
+      "generated_at": "2026-12-21T11:29:49.759003Z"
     },
     {
       "gemeente": "Eijsden-Margraten",
@@ -5801,14 +5801,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:05:55.057632Z"
+      "generated_at": "2026-12-21T11:29:55.030395Z"
     },
     {
       "gemeente": "Eindhoven",
       "slug": "eindhoven",
       "success": true,
-      "count": 267,
-      "file_size_kb": 196.14453125,
+      "count": 266,
+      "file_size_kb": 195.603515625,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -5822,7 +5822,7 @@
         },
         "DHL": {
           "success": true,
-          "count": 49,
+          "count": 48,
           "error": null
         },
         "DPD": {
@@ -5866,7 +5866,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:00.498052Z"
+      "generated_at": "2026-12-21T11:30:00.572119Z"
     },
     {
       "gemeente": "Elburg",
@@ -5931,7 +5931,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:05.842760Z"
+      "generated_at": "2026-12-21T11:30:06.965130Z"
     },
     {
       "gemeente": "Emmen",
@@ -5996,7 +5996,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:11.096562Z"
+      "generated_at": "2026-12-21T11:30:12.835048Z"
     },
     {
       "gemeente": "Enkhuizen",
@@ -6061,7 +6061,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:16.193177Z"
+      "generated_at": "2026-12-21T11:30:17.761021Z"
     },
     {
       "gemeente": "Enschede",
@@ -6126,7 +6126,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:21.335301Z"
+      "generated_at": "2026-12-21T11:30:23.216169Z"
     },
     {
       "gemeente": "Epe",
@@ -6191,7 +6191,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:26.167488Z"
+      "generated_at": "2026-12-21T11:30:28.517447Z"
     },
     {
       "gemeente": "Ermelo",
@@ -6256,7 +6256,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:31.222600Z"
+      "generated_at": "2026-12-21T11:30:34.282046Z"
     },
     {
       "gemeente": "Etten-Leur",
@@ -6321,7 +6321,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:35.816920Z"
+      "generated_at": "2026-12-21T11:30:39.761705Z"
     },
     {
       "gemeente": "Geertruidenberg",
@@ -6386,7 +6386,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:40.640878Z"
+      "generated_at": "2026-12-21T11:30:44.929426Z"
     },
     {
       "gemeente": "Geldrop-Mierlo",
@@ -6451,7 +6451,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:45.498141Z"
+      "generated_at": "2026-12-21T11:30:50.261920Z"
     },
     {
       "gemeente": "Gemert-Bakel",
@@ -6516,7 +6516,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:50.264348Z"
+      "generated_at": "2026-12-21T11:30:55.595676Z"
     },
     {
       "gemeente": "Gennep",
@@ -6581,7 +6581,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:54.914932Z"
+      "generated_at": "2026-12-21T11:31:00.971886Z"
     },
     {
       "gemeente": "Gilze en Rijen",
@@ -6646,7 +6646,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:06:59.663692Z"
+      "generated_at": "2026-12-21T11:31:06.111656Z"
     },
     {
       "gemeente": "Goeree-Overflakkee",
@@ -6711,7 +6711,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:07:05.651686Z"
+      "generated_at": "2026-12-21T11:31:11.817645Z"
     },
     {
       "gemeente": "Goes",
@@ -6776,7 +6776,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:07:11.203398Z"
+      "generated_at": "2026-12-21T11:31:16.820795Z"
     },
     {
       "gemeente": "Goirle",
@@ -6841,7 +6841,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:07:16.847366Z"
+      "generated_at": "2026-12-21T11:31:22.125387Z"
     },
     {
       "gemeente": "Gooise Meren",
@@ -6906,7 +6906,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:07:21.905741Z"
+      "generated_at": "2026-12-21T11:31:27.727188Z"
     },
     {
       "gemeente": "Gorinchem",
@@ -6971,7 +6971,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:07:26.804216Z"
+      "generated_at": "2026-12-21T11:31:33.275448Z"
     },
     {
       "gemeente": "Gouda",
@@ -7036,7 +7036,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:07:31.618153Z"
+      "generated_at": "2026-12-21T11:31:38.934843Z"
     },
     {
       "gemeente": "Groningen",
@@ -7101,7 +7101,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:07:36.676358Z"
+      "generated_at": "2026-12-21T11:31:44.419399Z"
     },
     {
       "gemeente": "Gulpen-Wittem",
@@ -7166,7 +7166,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:07:41.534552Z"
+      "generated_at": "2026-12-21T11:31:49.550360Z"
     },
     {
       "gemeente": "Haaksbergen",
@@ -7231,14 +7231,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:07:46.869869Z"
+      "generated_at": "2026-12-21T11:31:54.853679Z"
     },
     {
       "gemeente": "Haarlem",
       "slug": "haarlem",
       "success": true,
-      "count": 106,
-      "file_size_kb": 74.365234375,
+      "count": 105,
+      "file_size_kb": 73.8662109375,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -7252,7 +7252,7 @@
         },
         "DHL": {
           "success": true,
-          "count": 27,
+          "count": 26,
           "error": null
         },
         "DPD": {
@@ -7296,7 +7296,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:07:52.339087Z"
+      "generated_at": "2026-12-21T11:32:00.248220Z"
     },
     {
       "gemeente": "Haarlemmermeer",
@@ -7361,14 +7361,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:07:58.543400Z"
+      "generated_at": "2026-12-21T11:32:05.978502Z"
     },
     {
       "gemeente": "Halderberge",
       "slug": "halderberge",
       "success": true,
-      "count": 57,
-      "file_size_kb": 64.4150390625,
+      "count": 56,
+      "file_size_kb": 63.908203125,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -7382,7 +7382,7 @@
         },
         "DHL": {
           "success": true,
-          "count": 9,
+          "count": 8,
           "error": null
         },
         "DPD": {
@@ -7426,7 +7426,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:08:03.925522Z"
+      "generated_at": "2026-12-21T11:32:11.006756Z"
     },
     {
       "gemeente": "Hardenberg",
@@ -7491,7 +7491,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:08:10.293592Z"
+      "generated_at": "2026-12-21T11:32:17.245641Z"
     },
     {
       "gemeente": "Harderwijk",
@@ -7556,7 +7556,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:08:15.217012Z"
+      "generated_at": "2026-12-21T11:32:22.714332Z"
     },
     {
       "gemeente": "Hardinxveld-Giessendam",
@@ -7621,7 +7621,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:08:21.004434Z"
+      "generated_at": "2026-12-21T11:32:27.536136Z"
     },
     {
       "gemeente": "Harlingen",
@@ -7686,7 +7686,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:08:26.598360Z"
+      "generated_at": "2026-12-21T11:32:32.584499Z"
     },
     {
       "gemeente": "Hattem",
@@ -7751,7 +7751,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:08:31.347117Z"
+      "generated_at": "2026-12-21T11:32:37.851078Z"
     },
     {
       "gemeente": "Heemskerk",
@@ -7816,7 +7816,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:08:36.349052Z"
+      "generated_at": "2026-12-21T11:32:42.596882Z"
     },
     {
       "gemeente": "Heemstede",
@@ -7881,7 +7881,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:08:41.502237Z"
+      "generated_at": "2026-12-21T11:32:47.868000Z"
     },
     {
       "gemeente": "Heerde",
@@ -7946,7 +7946,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:08:46.387971Z"
+      "generated_at": "2026-12-21T11:32:53.080334Z"
     },
     {
       "gemeente": "Heerenveen",
@@ -8011,7 +8011,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:08:51.817742Z"
+      "generated_at": "2026-12-21T11:32:58.284024Z"
     },
     {
       "gemeente": "Heerlen",
@@ -8076,7 +8076,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:08:57.970558Z"
+      "generated_at": "2026-12-21T11:33:04.116756Z"
     },
     {
       "gemeente": "Heeze-Leende",
@@ -8141,7 +8141,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:09:02.976419Z"
+      "generated_at": "2026-12-21T11:33:09.053304Z"
     },
     {
       "gemeente": "Heiloo",
@@ -8206,7 +8206,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:09:07.751202Z"
+      "generated_at": "2026-12-21T11:33:14.506443Z"
     },
     {
       "gemeente": "Hellendoorn",
@@ -8271,7 +8271,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:09:12.967690Z"
+      "generated_at": "2026-12-21T11:33:20.174033Z"
     },
     {
       "gemeente": "Helmond",
@@ -8336,7 +8336,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:09:18.105193Z"
+      "generated_at": "2026-12-21T11:33:25.553220Z"
     },
     {
       "gemeente": "Hendrik-Ido-Ambacht",
@@ -8401,7 +8401,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:09:23.403741Z"
+      "generated_at": "2026-12-21T11:33:30.691792Z"
     },
     {
       "gemeente": "Hengelo",
@@ -8466,7 +8466,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:09:28.400446Z"
+      "generated_at": "2026-12-21T11:33:36.071250Z"
     },
     {
       "gemeente": "Het Hogeland",
@@ -8531,7 +8531,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:09:33.552486Z"
+      "generated_at": "2026-12-21T11:33:41.548632Z"
     },
     {
       "gemeente": "Heumen",
@@ -8596,7 +8596,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:09:38.676129Z"
+      "generated_at": "2026-12-21T11:33:47.001963Z"
     },
     {
       "gemeente": "Heusden",
@@ -8661,7 +8661,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:09:43.606018Z"
+      "generated_at": "2026-12-21T11:33:52.297169Z"
     },
     {
       "gemeente": "Hillegom",
@@ -8726,7 +8726,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:09:49.040491Z"
+      "generated_at": "2026-12-21T11:33:57.294260Z"
     },
     {
       "gemeente": "Hilvarenbeek",
@@ -8791,7 +8791,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:09:54.022728Z"
+      "generated_at": "2026-12-21T11:34:02.499259Z"
     },
     {
       "gemeente": "Hilversum",
@@ -8856,7 +8856,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:09:59.443831Z"
+      "generated_at": "2026-12-21T11:34:08.180503Z"
     },
     {
       "gemeente": "Hoeksche Waard",
@@ -8921,7 +8921,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:10:06.231853Z"
+      "generated_at": "2026-12-21T11:34:13.846728Z"
     },
     {
       "gemeente": "Hof van Twente",
@@ -8986,14 +8986,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:10:11.934673Z"
+      "generated_at": "2026-12-21T11:34:19.200469Z"
     },
     {
       "gemeente": "Hollands Kroon",
       "slug": "hollands-kroon",
       "success": true,
       "count": 73,
-      "file_size_kb": 49.8857421875,
+      "file_size_kb": 49.876953125,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -9051,7 +9051,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:10:17.686109Z"
+      "generated_at": "2026-12-21T11:34:25.038145Z"
     },
     {
       "gemeente": "Hoogeveen",
@@ -9116,7 +9116,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:10:22.651525Z"
+      "generated_at": "2026-12-21T11:34:30.080108Z"
     },
     {
       "gemeente": "Hoorn",
@@ -9181,7 +9181,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:10:27.584647Z"
+      "generated_at": "2026-12-21T11:34:35.375993Z"
     },
     {
       "gemeente": "Horst aan de Maas",
@@ -9246,7 +9246,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:10:32.935221Z"
+      "generated_at": "2026-12-21T11:34:40.290547Z"
     },
     {
       "gemeente": "Houten",
@@ -9311,7 +9311,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:10:38.348250Z"
+      "generated_at": "2026-12-21T11:34:45.213759Z"
     },
     {
       "gemeente": "Huizen",
@@ -9376,7 +9376,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:10:44.009835Z"
+      "generated_at": "2026-12-21T11:34:50.110062Z"
     },
     {
       "gemeente": "Hulst",
@@ -9441,14 +9441,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:10:49.903132Z"
+      "generated_at": "2026-12-21T11:34:54.895189Z"
     },
     {
       "gemeente": "IJsselstein",
       "slug": "ijsselstein",
       "success": true,
-      "count": 25,
-      "file_size_kb": 44.693359375,
+      "count": 24,
+      "file_size_kb": 44.1494140625,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -9462,7 +9462,7 @@
         },
         "DHL": {
           "success": true,
-          "count": 5,
+          "count": 4,
           "error": null
         },
         "DPD": {
@@ -9506,7 +9506,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:10:55.183728Z"
+      "generated_at": "2026-12-21T11:34:59.786672Z"
     },
     {
       "gemeente": "Kaag en Braassem",
@@ -9571,7 +9571,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:11:00.457007Z"
+      "generated_at": "2026-12-21T11:35:05.600544Z"
     },
     {
       "gemeente": "Kampen",
@@ -9636,7 +9636,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:11:06.444652Z"
+      "generated_at": "2026-12-21T11:35:11.222918Z"
     },
     {
       "gemeente": "Kapelle",
@@ -9701,7 +9701,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:11:11.223834Z"
+      "generated_at": "2026-12-21T11:35:16.538242Z"
     },
     {
       "gemeente": "Katwijk",
@@ -9766,14 +9766,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:11:16.700493Z"
+      "generated_at": "2026-12-21T11:35:21.571798Z"
     },
     {
       "gemeente": "Kerkrade",
       "slug": "kerkrade",
       "success": true,
-      "count": 57,
-      "file_size_kb": 57.1474609375,
+      "count": 56,
+      "file_size_kb": 56.67578125,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -9787,7 +9787,7 @@
         },
         "DHL": {
           "success": true,
-          "count": 11,
+          "count": 10,
           "error": null
         },
         "DPD": {
@@ -9831,7 +9831,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:11:21.464886Z"
+      "generated_at": "2026-12-21T11:35:27.064066Z"
     },
     {
       "gemeente": "Koggenland",
@@ -9896,7 +9896,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:11:26.825737Z"
+      "generated_at": "2026-12-21T11:35:32.600132Z"
     },
     {
       "gemeente": "Krimpen aan den IJssel",
@@ -9961,7 +9961,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:11:31.819198Z"
+      "generated_at": "2026-12-21T11:35:38.003525Z"
     },
     {
       "gemeente": "Krimpenerwaard",
@@ -10026,7 +10026,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:11:37.432059Z"
+      "generated_at": "2026-12-21T11:35:43.794633Z"
     },
     {
       "gemeente": "Laarbeek",
@@ -10091,7 +10091,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:11:42.464268Z"
+      "generated_at": "2026-12-21T11:35:48.793786Z"
     },
     {
       "gemeente": "Land van Cuijk",
@@ -10156,7 +10156,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:11:47.938463Z"
+      "generated_at": "2026-12-21T11:35:53.966957Z"
     },
     {
       "gemeente": "Landgraaf",
@@ -10221,7 +10221,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:11:53.106805Z"
+      "generated_at": "2026-12-21T11:35:58.733465Z"
     },
     {
       "gemeente": "Landsmeer",
@@ -10286,7 +10286,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:11:58.006950Z"
+      "generated_at": "2026-12-21T11:36:04.720507Z"
     },
     {
       "gemeente": "Lansingerland",
@@ -10351,7 +10351,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:12:03.803687Z"
+      "generated_at": "2026-12-21T11:36:10.943697Z"
     },
     {
       "gemeente": "Laren",
@@ -10416,7 +10416,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:12:08.974340Z"
+      "generated_at": "2026-12-21T11:36:16.317785Z"
     },
     {
       "gemeente": "Leeuwarden",
@@ -10481,7 +10481,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:12:14.880003Z"
+      "generated_at": "2026-12-21T11:36:21.549648Z"
     },
     {
       "gemeente": "Leiden",
@@ -10546,7 +10546,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:12:20.304627Z"
+      "generated_at": "2026-12-21T11:36:26.789147Z"
     },
     {
       "gemeente": "Leiderdorp",
@@ -10611,7 +10611,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:12:25.530459Z"
+      "generated_at": "2026-12-21T11:36:31.724514Z"
     },
     {
       "gemeente": "Leidschendam-Voorburg",
@@ -10676,7 +10676,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:12:31.130293Z"
+      "generated_at": "2026-12-21T11:36:36.688455Z"
     },
     {
       "gemeente": "Lelystad",
@@ -10741,7 +10741,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:12:36.938395Z"
+      "generated_at": "2026-12-21T11:36:41.809428Z"
     },
     {
       "gemeente": "Leudal",
@@ -10806,7 +10806,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:12:42.464146Z"
+      "generated_at": "2026-12-21T11:36:46.762068Z"
     },
     {
       "gemeente": "Leusden",
@@ -10871,7 +10871,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:12:47.367335Z"
+      "generated_at": "2026-12-21T11:36:52.336216Z"
     },
     {
       "gemeente": "Lingewaard",
@@ -10936,7 +10936,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:12:52.296137Z"
+      "generated_at": "2026-12-21T11:36:58.250462Z"
     },
     {
       "gemeente": "Lisse",
@@ -11001,7 +11001,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:12:57.723254Z"
+      "generated_at": "2026-12-21T11:37:03.124867Z"
     },
     {
       "gemeente": "Lochem",
@@ -11066,7 +11066,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:13:03.458872Z"
+      "generated_at": "2026-12-21T11:37:09.082148Z"
     },
     {
       "gemeente": "Loon op Zand",
@@ -11131,7 +11131,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:13:08.388759Z"
+      "generated_at": "2026-12-21T11:37:14.110900Z"
     },
     {
       "gemeente": "Lopik",
@@ -11196,14 +11196,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:13:13.800792Z"
+      "generated_at": "2026-12-21T11:37:19.850190Z"
     },
     {
       "gemeente": "Losser",
       "slug": "losser",
       "success": true,
-      "count": 28,
-      "file_size_kb": 45.5849609375,
+      "count": 29,
+      "file_size_kb": 45.94140625,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -11232,7 +11232,7 @@
         },
         "VintedGo": {
           "success": true,
-          "count": 5,
+          "count": 6,
           "error": null
         },
         "GLS": {
@@ -11261,7 +11261,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:13:18.706039Z"
+      "generated_at": "2026-12-21T11:37:25.249000Z"
     },
     {
       "gemeente": "Maasdriel",
@@ -11326,7 +11326,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:13:24.156441Z"
+      "generated_at": "2026-12-21T11:37:30.728758Z"
     },
     {
       "gemeente": "Maasgouw",
@@ -11391,7 +11391,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:13:28.919032Z"
+      "generated_at": "2026-12-21T11:37:36.209406Z"
     },
     {
       "gemeente": "Maashorst",
@@ -11456,7 +11456,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:13:33.670773Z"
+      "generated_at": "2026-12-21T11:37:41.658823Z"
     },
     {
       "gemeente": "Maassluis",
@@ -11521,7 +11521,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:13:38.415766Z"
+      "generated_at": "2026-12-21T11:37:47.101393Z"
     },
     {
       "gemeente": "Maastricht",
@@ -11586,7 +11586,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:13:43.429988Z"
+      "generated_at": "2026-12-21T11:37:52.452695Z"
     },
     {
       "gemeente": "Medemblik",
@@ -11651,14 +11651,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:13:48.351465Z"
+      "generated_at": "2026-12-21T11:37:57.819275Z"
     },
     {
       "gemeente": "Meerssen",
       "slug": "meerssen",
       "success": true,
-      "count": 14,
-      "file_size_kb": 33.58984375,
+      "count": 13,
+      "file_size_kb": 33.0771484375,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -11672,7 +11672,7 @@
         },
         "DHL": {
           "success": true,
-          "count": 3,
+          "count": 2,
           "error": null
         },
         "DPD": {
@@ -11716,7 +11716,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:13:53.212203Z"
+      "generated_at": "2026-12-21T11:38:02.626783Z"
     },
     {
       "gemeente": "Meierijstad",
@@ -11781,7 +11781,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:13:58.668845Z"
+      "generated_at": "2026-12-21T11:38:08.221890Z"
     },
     {
       "gemeente": "Meppel",
@@ -11846,7 +11846,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:14:03.800814Z"
+      "generated_at": "2026-12-21T11:38:13.269118Z"
     },
     {
       "gemeente": "Middelburg",
@@ -11911,7 +11911,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:14:09.475501Z"
+      "generated_at": "2026-12-21T11:38:18.230404Z"
     },
     {
       "gemeente": "Midden-Delfland",
@@ -11976,7 +11976,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:14:14.731972Z"
+      "generated_at": "2026-12-21T11:38:23.842918Z"
     },
     {
       "gemeente": "Midden-Drenthe",
@@ -12041,7 +12041,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:14:19.794974Z"
+      "generated_at": "2026-12-21T11:38:29.561415Z"
     },
     {
       "gemeente": "Midden-Groningen",
@@ -12106,7 +12106,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:14:25.225036Z"
+      "generated_at": "2026-12-21T11:38:35.331683Z"
     },
     {
       "gemeente": "Moerdijk",
@@ -12171,7 +12171,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:14:30.384395Z"
+      "generated_at": "2026-12-21T11:38:40.573564Z"
     },
     {
       "gemeente": "Molenlanden",
@@ -12236,7 +12236,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:14:35.772593Z"
+      "generated_at": "2026-12-21T11:38:46.226923Z"
     },
     {
       "gemeente": "Montferland",
@@ -12301,7 +12301,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:14:41.103246Z"
+      "generated_at": "2026-12-21T11:38:51.414814Z"
     },
     {
       "gemeente": "Montfoort",
@@ -12366,7 +12366,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:14:46.350371Z"
+      "generated_at": "2026-12-21T11:38:56.325388Z"
     },
     {
       "gemeente": "Mook en Middelaar",
@@ -12431,7 +12431,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:14:51.696925Z"
+      "generated_at": "2026-12-21T11:39:01.840521Z"
     },
     {
       "gemeente": "Neder-Betuwe",
@@ -12496,7 +12496,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:14:56.737892Z"
+      "generated_at": "2026-12-21T11:39:06.895097Z"
     },
     {
       "gemeente": "Nederweert",
@@ -12561,7 +12561,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:15:01.951524Z"
+      "generated_at": "2026-12-21T11:39:12.159038Z"
     },
     {
       "gemeente": "Nieuwegein",
@@ -12626,7 +12626,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:15:07.423814Z"
+      "generated_at": "2026-12-21T11:39:17.031662Z"
     },
     {
       "gemeente": "Nieuwkoop",
@@ -12691,7 +12691,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:15:13.258846Z"
+      "generated_at": "2026-12-21T11:39:22.260534Z"
     },
     {
       "gemeente": "Nijkerk",
@@ -12756,7 +12756,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:15:18.529019Z"
+      "generated_at": "2026-12-21T11:39:27.471568Z"
     },
     {
       "gemeente": "Nijmegen",
@@ -12821,7 +12821,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:15:23.679687Z"
+      "generated_at": "2026-12-21T11:39:33.121349Z"
     },
     {
       "gemeente": "Nissewaard",
@@ -12886,7 +12886,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:15:29.528403Z"
+      "generated_at": "2026-12-21T11:39:38.514893Z"
     },
     {
       "gemeente": "Noardeast-Fryslân",
@@ -12951,7 +12951,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:15:34.829910Z"
+      "generated_at": "2026-12-21T11:39:44.135584Z"
     },
     {
       "gemeente": "Noord-Beveland",
@@ -13016,7 +13016,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:15:40.508819Z"
+      "generated_at": "2026-12-21T11:39:49.170693Z"
     },
     {
       "gemeente": "Noordenveld",
@@ -13081,7 +13081,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:15:45.809582Z"
+      "generated_at": "2026-12-21T11:39:54.727992Z"
     },
     {
       "gemeente": "Noordoostpolder",
@@ -13146,7 +13146,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:15:51.249204Z"
+      "generated_at": "2026-12-21T11:39:59.806171Z"
     },
     {
       "gemeente": "Noordwijk",
@@ -13211,7 +13211,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:15:56.652073Z"
+      "generated_at": "2026-12-21T11:40:05.693658Z"
     },
     {
       "gemeente": "Nuenen",
@@ -13276,7 +13276,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:16:01.999231Z"
+      "generated_at": "2026-12-21T11:40:11.934957Z"
     },
     {
       "gemeente": "Nunspeet",
@@ -13341,7 +13341,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:16:06.972630Z"
+      "generated_at": "2026-12-21T11:40:16.735490Z"
     },
     {
       "gemeente": "Oegstgeest",
@@ -13406,7 +13406,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:16:11.912071Z"
+      "generated_at": "2026-12-21T11:40:21.419769Z"
     },
     {
       "gemeente": "Oirschot",
@@ -13471,7 +13471,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:16:17.237677Z"
+      "generated_at": "2026-12-21T11:40:26.164026Z"
     },
     {
       "gemeente": "Oisterwijk",
@@ -13536,7 +13536,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:16:22.045963Z"
+      "generated_at": "2026-12-21T11:40:31.079830Z"
     },
     {
       "gemeente": "Oldambt",
@@ -13601,7 +13601,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:16:27.506938Z"
+      "generated_at": "2026-12-21T11:40:35.845804Z"
     },
     {
       "gemeente": "Oldebroek",
@@ -13666,7 +13666,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:16:32.892791Z"
+      "generated_at": "2026-12-21T11:40:41.295550Z"
     },
     {
       "gemeente": "Oldenzaal",
@@ -13731,7 +13731,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:16:38.344210Z"
+      "generated_at": "2026-12-21T11:40:46.491664Z"
     },
     {
       "gemeente": "Olst-Wijhe",
@@ -13796,7 +13796,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:16:43.370163Z"
+      "generated_at": "2026-12-21T11:40:51.523058Z"
     },
     {
       "gemeente": "Ommen",
@@ -13861,7 +13861,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:16:48.694654Z"
+      "generated_at": "2026-12-21T11:40:56.388207Z"
     },
     {
       "gemeente": "Oost Gelre",
@@ -13926,7 +13926,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:16:54.201508Z"
+      "generated_at": "2026-12-21T11:41:01.757597Z"
     },
     {
       "gemeente": "Oosterhout",
@@ -13991,7 +13991,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:16:59.182053Z"
+      "generated_at": "2026-12-21T11:41:06.801776Z"
     },
     {
       "gemeente": "Ooststellingwerf",
@@ -14056,7 +14056,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:17:04.892272Z"
+      "generated_at": "2026-12-21T11:41:11.797541Z"
     },
     {
       "gemeente": "Oostzaan",
@@ -14121,7 +14121,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:17:10.289243Z"
+      "generated_at": "2026-12-21T11:41:17.278434Z"
     },
     {
       "gemeente": "Opmeer",
@@ -14186,7 +14186,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:17:15.635967Z"
+      "generated_at": "2026-12-21T11:41:22.760837Z"
     },
     {
       "gemeente": "Opsterland",
@@ -14251,7 +14251,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:17:20.963596Z"
+      "generated_at": "2026-12-21T11:41:28.223759Z"
     },
     {
       "gemeente": "Oss",
@@ -14316,7 +14316,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:17:26.236249Z"
+      "generated_at": "2026-12-21T11:41:34.122033Z"
     },
     {
       "gemeente": "Oude IJsselstreek",
@@ -14381,7 +14381,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:17:31.857920Z"
+      "generated_at": "2026-12-21T11:41:39.757379Z"
     },
     {
       "gemeente": "Ouder-Amstel",
@@ -14446,7 +14446,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:17:36.831626Z"
+      "generated_at": "2026-12-21T11:41:44.605326Z"
     },
     {
       "gemeente": "Oudewater",
@@ -14511,7 +14511,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:17:42.442382Z"
+      "generated_at": "2026-12-21T11:41:49.884391Z"
     },
     {
       "gemeente": "Overbetuwe",
@@ -14576,7 +14576,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:17:47.554739Z"
+      "generated_at": "2026-12-21T11:41:55.552181Z"
     },
     {
       "gemeente": "Papendrecht",
@@ -14641,7 +14641,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:17:53.050573Z"
+      "generated_at": "2026-12-21T11:42:00.608937Z"
     },
     {
       "gemeente": "Peel en Maas",
@@ -14706,7 +14706,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:17:58.684859Z"
+      "generated_at": "2026-12-21T11:42:06.138124Z"
     },
     {
       "gemeente": "Pekela",
@@ -14771,7 +14771,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:18:04.341300Z"
+      "generated_at": "2026-12-21T11:42:11.216173Z"
     },
     {
       "gemeente": "Pijnacker-Nootdorp",
@@ -14836,7 +14836,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:18:09.644391Z"
+      "generated_at": "2026-12-21T11:42:16.242924Z"
     },
     {
       "gemeente": "Purmerend",
@@ -14901,7 +14901,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:18:15.251401Z"
+      "generated_at": "2026-12-21T11:42:21.692030Z"
     },
     {
       "gemeente": "Putten",
@@ -14966,7 +14966,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:18:21.029418Z"
+      "generated_at": "2026-12-21T11:42:26.626589Z"
     },
     {
       "gemeente": "Raalte",
@@ -15031,7 +15031,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:18:27.230057Z"
+      "generated_at": "2026-12-21T11:42:31.743263Z"
     },
     {
       "gemeente": "Reimerswaal",
@@ -15096,7 +15096,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:18:33.083932Z"
+      "generated_at": "2026-12-21T11:42:37.409151Z"
     },
     {
       "gemeente": "Renkum",
@@ -15161,7 +15161,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:18:38.196688Z"
+      "generated_at": "2026-12-21T11:42:42.329353Z"
     },
     {
       "gemeente": "Renswoude",
@@ -15226,7 +15226,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:18:43.025913Z"
+      "generated_at": "2026-12-21T11:42:47.700240Z"
     },
     {
       "gemeente": "Reusel-De Mierden",
@@ -15291,7 +15291,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:18:48.603623Z"
+      "generated_at": "2026-12-21T11:42:53.185210Z"
     },
     {
       "gemeente": "Rheden",
@@ -15356,7 +15356,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:18:53.836530Z"
+      "generated_at": "2026-12-21T11:42:58.715358Z"
     },
     {
       "gemeente": "Rhenen",
@@ -15421,7 +15421,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:18:59.446392Z"
+      "generated_at": "2026-12-21T11:43:04.088629Z"
     },
     {
       "gemeente": "Ridderkerk",
@@ -15486,7 +15486,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:19:05.069090Z"
+      "generated_at": "2026-12-21T11:43:08.939073Z"
     },
     {
       "gemeente": "Rijssen-Holten",
@@ -15551,7 +15551,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:19:10.178782Z"
+      "generated_at": "2026-12-21T11:43:14.278418Z"
     },
     {
       "gemeente": "Rijswijk",
@@ -15616,7 +15616,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:19:15.283133Z"
+      "generated_at": "2026-12-21T11:43:20.024426Z"
     },
     {
       "gemeente": "Roerdalen",
@@ -15681,7 +15681,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:19:20.459893Z"
+      "generated_at": "2026-12-21T11:43:25.073171Z"
     },
     {
       "gemeente": "Roermond",
@@ -15746,7 +15746,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:19:25.260408Z"
+      "generated_at": "2026-12-21T11:43:30.215252Z"
     },
     {
       "gemeente": "Roosendaal",
@@ -15811,7 +15811,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:19:29.919102Z"
+      "generated_at": "2026-12-21T11:43:35.462461Z"
     },
     {
       "gemeente": "Rotterdam",
@@ -15876,7 +15876,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:19:36.016150Z"
+      "generated_at": "2026-12-21T11:43:42.041633Z"
     },
     {
       "gemeente": "Rozendaal",
@@ -16005,7 +16005,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:19:46.827654Z"
+      "generated_at": "2026-12-21T11:43:52.476847Z"
     },
     {
       "gemeente": "Schagen",
@@ -16070,7 +16070,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:19:52.709287Z"
+      "generated_at": "2026-12-21T11:43:57.709575Z"
     },
     {
       "gemeente": "Scherpenzeel",
@@ -16135,7 +16135,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:19:58.243691Z"
+      "generated_at": "2026-12-21T11:44:02.498747Z"
     },
     {
       "gemeente": "Schiedam",
@@ -16200,7 +16200,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:20:04.139651Z"
+      "generated_at": "2026-12-21T11:44:08.172488Z"
     },
     {
       "gemeente": "Schiermonnikoog",
@@ -16265,7 +16265,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:20:09.649353Z"
+      "generated_at": "2026-12-21T11:44:13.483900Z"
     },
     {
       "gemeente": "Schouwen-Duiveland",
@@ -16330,7 +16330,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:20:15.283821Z"
+      "generated_at": "2026-12-21T11:44:18.993638Z"
     },
     {
       "gemeente": "Simpelveld",
@@ -16395,7 +16395,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:20:20.806701Z"
+      "generated_at": "2026-12-21T11:44:23.680494Z"
     },
     {
       "gemeente": "Sint-Michielsgestel",
@@ -16460,7 +16460,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:20:25.681836Z"
+      "generated_at": "2026-12-21T11:44:29.125474Z"
     },
     {
       "gemeente": "Sittard-Geleen",
@@ -16525,7 +16525,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:20:31.156977Z"
+      "generated_at": "2026-12-21T11:44:34.899052Z"
     },
     {
       "gemeente": "Sliedrecht",
@@ -16590,7 +16590,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:20:35.990268Z"
+      "generated_at": "2026-12-21T11:44:40.088027Z"
     },
     {
       "gemeente": "Sluis",
@@ -16655,7 +16655,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:20:41.352279Z"
+      "generated_at": "2026-12-21T11:44:45.140827Z"
     },
     {
       "gemeente": "Smallingerland",
@@ -16720,14 +16720,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:20:46.313117Z"
+      "generated_at": "2026-12-21T11:44:49.923840Z"
     },
     {
       "gemeente": "Soest",
       "slug": "soest",
       "success": true,
-      "count": 54,
-      "file_size_kb": 62.6123046875,
+      "count": 55,
+      "file_size_kb": 62.9736328125,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -16756,7 +16756,7 @@
         },
         "VintedGo": {
           "success": true,
-          "count": 4,
+          "count": 5,
           "error": null
         },
         "GLS": {
@@ -16785,7 +16785,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:20:51.073609Z"
+      "generated_at": "2026-12-21T11:44:54.844192Z"
     },
     {
       "gemeente": "Someren",
@@ -16850,7 +16850,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:20:58.032284Z"
+      "generated_at": "2026-12-21T11:44:59.753575Z"
     },
     {
       "gemeente": "Son en Breugel",
@@ -16915,7 +16915,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:21:04.826954Z"
+      "generated_at": "2026-12-21T11:45:05.408120Z"
     },
     {
       "gemeente": "Stadskanaal",
@@ -16980,7 +16980,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:21:11.676533Z"
+      "generated_at": "2026-12-21T11:45:10.597449Z"
     },
     {
       "gemeente": "Staphorst",
@@ -17045,7 +17045,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:21:16.757214Z"
+      "generated_at": "2026-12-21T11:45:15.572113Z"
     },
     {
       "gemeente": "Stede Broec",
@@ -17110,7 +17110,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:21:21.993061Z"
+      "generated_at": "2026-12-21T11:45:20.999653Z"
     },
     {
       "gemeente": "Steenbergen",
@@ -17175,7 +17175,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:21:27.666290Z"
+      "generated_at": "2026-12-21T11:45:26.267434Z"
     },
     {
       "gemeente": "Steenwijkerland",
@@ -17240,7 +17240,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:21:33.420400Z"
+      "generated_at": "2026-12-21T11:45:31.939414Z"
     },
     {
       "gemeente": "Stein",
@@ -17305,7 +17305,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:21:38.315944Z"
+      "generated_at": "2026-12-21T11:45:37.265375Z"
     },
     {
       "gemeente": "Stichtse Vecht",
@@ -17370,7 +17370,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:21:43.783819Z"
+      "generated_at": "2026-12-21T11:45:42.818938Z"
     },
     {
       "gemeente": "Súdwest-Fryslân",
@@ -17435,7 +17435,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:21:49.651455Z"
+      "generated_at": "2026-12-21T11:45:48.711155Z"
     },
     {
       "gemeente": "Terneuzen",
@@ -17500,7 +17500,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:21:54.498102Z"
+      "generated_at": "2026-12-21T11:45:53.905516Z"
     },
     {
       "gemeente": "Terschelling",
@@ -17565,7 +17565,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:21:59.945823Z"
+      "generated_at": "2026-12-21T11:45:59.272772Z"
     },
     {
       "gemeente": "Texel",
@@ -17630,7 +17630,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:22:05.788341Z"
+      "generated_at": "2026-12-21T11:46:04.774647Z"
     },
     {
       "gemeente": "Teylingen",
@@ -17695,7 +17695,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:22:11.306335Z"
+      "generated_at": "2026-12-21T11:46:10.199349Z"
     },
     {
       "gemeente": "Tholen",
@@ -17760,7 +17760,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:22:16.521302Z"
+      "generated_at": "2026-12-21T11:46:15.550116Z"
     },
     {
       "gemeente": "Tiel",
@@ -17825,7 +17825,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:22:21.513378Z"
+      "generated_at": "2026-12-21T11:46:20.523835Z"
     },
     {
       "gemeente": "Tilburg",
@@ -17890,7 +17890,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:22:27.008648Z"
+      "generated_at": "2026-12-21T11:46:26.023869Z"
     },
     {
       "gemeente": "Tubbergen",
@@ -17955,14 +17955,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:22:32.834316Z"
+      "generated_at": "2026-12-21T11:46:31.186637Z"
     },
     {
       "gemeente": "Twenterand",
       "slug": "twenterand",
       "success": true,
-      "count": 78,
-      "file_size_kb": 112.978515625,
+      "count": 77,
+      "file_size_kb": 112.6298828125,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -18011,7 +18011,7 @@
         },
         "InPost": {
           "success": true,
-          "count": 9,
+          "count": 8,
           "error": null
         },
         "Budbee": {
@@ -18020,7 +18020,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:22:38.060152Z"
+      "generated_at": "2026-12-21T11:46:36.668363Z"
     },
     {
       "gemeente": "Tynaarlo",
@@ -18085,7 +18085,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:22:43.794862Z"
+      "generated_at": "2026-12-21T11:46:42.122968Z"
     },
     {
       "gemeente": "Tytsjerksteradiel",
@@ -18150,7 +18150,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:22:49.907387Z"
+      "generated_at": "2026-12-21T11:46:47.349802Z"
     },
     {
       "gemeente": "Uitgeest",
@@ -18215,7 +18215,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:22:55.339609Z"
+      "generated_at": "2026-12-21T11:46:53.005779Z"
     },
     {
       "gemeente": "Uithoorn",
@@ -18280,7 +18280,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:23:00.601341Z"
+      "generated_at": "2026-12-21T11:46:58.719842Z"
     },
     {
       "gemeente": "Urk",
@@ -18345,7 +18345,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:23:05.757157Z"
+      "generated_at": "2026-12-21T11:47:04.675571Z"
     },
     {
       "gemeente": "Utrecht",
@@ -18410,7 +18410,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:23:11.375511Z"
+      "generated_at": "2026-12-21T11:47:10.771534Z"
     },
     {
       "gemeente": "Utrechtse Heuvelrug",
@@ -18475,7 +18475,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:23:16.970342Z"
+      "generated_at": "2026-12-21T11:47:16.125446Z"
     },
     {
       "gemeente": "Vaals",
@@ -18540,7 +18540,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:23:22.668032Z"
+      "generated_at": "2026-12-21T11:47:21.596937Z"
     },
     {
       "gemeente": "Valkenburg aan de Geul",
@@ -18605,7 +18605,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:23:27.510399Z"
+      "generated_at": "2026-12-21T11:47:27.381895Z"
     },
     {
       "gemeente": "Valkenswaard",
@@ -18670,7 +18670,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:23:32.339242Z"
+      "generated_at": "2026-12-21T11:47:32.246592Z"
     },
     {
       "gemeente": "Veendam",
@@ -18735,7 +18735,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:23:37.831551Z"
+      "generated_at": "2026-12-21T11:47:37.352056Z"
     },
     {
       "gemeente": "Veenendaal",
@@ -18800,7 +18800,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:23:42.890813Z"
+      "generated_at": "2026-12-21T11:47:42.081199Z"
     },
     {
       "gemeente": "Veere",
@@ -18865,14 +18865,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:23:48.341391Z"
+      "generated_at": "2026-12-21T11:47:47.368481Z"
     },
     {
       "gemeente": "Veldhoven",
       "slug": "veldhoven",
       "success": true,
-      "count": 44,
-      "file_size_kb": 47.5859375,
+      "count": 43,
+      "file_size_kb": 47.1015625,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -18886,7 +18886,7 @@
         },
         "DHL": {
           "success": true,
-          "count": 7,
+          "count": 6,
           "error": null
         },
         "DPD": {
@@ -18930,7 +18930,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:23:53.279174Z"
+      "generated_at": "2026-12-21T11:47:52.521528Z"
     },
     {
       "gemeente": "Velsen",
@@ -18995,7 +18995,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:23:58.711964Z"
+      "generated_at": "2026-12-21T11:47:58.183097Z"
     },
     {
       "gemeente": "Venlo",
@@ -19060,7 +19060,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:24:03.968974Z"
+      "generated_at": "2026-12-21T11:48:04.357115Z"
     },
     {
       "gemeente": "Venray",
@@ -19125,7 +19125,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:24:09.530963Z"
+      "generated_at": "2026-12-21T11:48:10.107885Z"
     },
     {
       "gemeente": "Vijfheerenlanden",
@@ -19190,7 +19190,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:24:14.650454Z"
+      "generated_at": "2026-12-21T11:48:15.850564Z"
     },
     {
       "gemeente": "Vlaardingen",
@@ -19255,7 +19255,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:24:20.305202Z"
+      "generated_at": "2026-12-21T11:48:21.054324Z"
     },
     {
       "gemeente": "Vlieland",
@@ -19320,7 +19320,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:24:25.071426Z"
+      "generated_at": "2026-12-21T11:48:26.311446Z"
     },
     {
       "gemeente": "Vlissingen",
@@ -19385,7 +19385,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:24:30.635126Z"
+      "generated_at": "2026-12-21T11:48:31.292649Z"
     },
     {
       "gemeente": "Voerendaal",
@@ -19450,7 +19450,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:24:36.422701Z"
+      "generated_at": "2026-12-21T11:48:36.337768Z"
     },
     {
       "gemeente": "Voorne aan Zee",
@@ -19515,7 +19515,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:24:41.847543Z"
+      "generated_at": "2026-12-21T11:48:41.684654Z"
     },
     {
       "gemeente": "Voorschoten",
@@ -19580,7 +19580,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:24:46.623344Z"
+      "generated_at": "2026-12-21T11:48:46.942909Z"
     },
     {
       "gemeente": "Voorst",
@@ -19645,7 +19645,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:24:51.586339Z"
+      "generated_at": "2026-12-21T11:48:51.721631Z"
     },
     {
       "gemeente": "Vught",
@@ -19710,7 +19710,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:24:56.496633Z"
+      "generated_at": "2026-12-21T11:48:56.688272Z"
     },
     {
       "gemeente": "Waadhoeke",
@@ -19775,7 +19775,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:25:02.064802Z"
+      "generated_at": "2026-12-21T11:49:01.746030Z"
     },
     {
       "gemeente": "Waalre",
@@ -19840,7 +19840,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:25:07.210304Z"
+      "generated_at": "2026-12-21T11:49:06.903193Z"
     },
     {
       "gemeente": "Waalwijk",
@@ -19905,7 +19905,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:25:11.861794Z"
+      "generated_at": "2026-12-21T11:49:12.117445Z"
     },
     {
       "gemeente": "Waddinxveen",
@@ -19970,7 +19970,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:25:16.923266Z"
+      "generated_at": "2026-12-21T11:49:17.037791Z"
     },
     {
       "gemeente": "Wageningen",
@@ -20035,7 +20035,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:25:21.719063Z"
+      "generated_at": "2026-12-21T11:49:21.790832Z"
     },
     {
       "gemeente": "Wassenaar",
@@ -20100,7 +20100,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:25:26.816316Z"
+      "generated_at": "2026-12-21T11:49:26.708561Z"
     },
     {
       "gemeente": "Waterland",
@@ -20165,7 +20165,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:25:32.719920Z"
+      "generated_at": "2026-12-21T11:49:31.888358Z"
     },
     {
       "gemeente": "Weert",
@@ -20230,7 +20230,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:25:37.876437Z"
+      "generated_at": "2026-12-21T11:49:37.480349Z"
     },
     {
       "gemeente": "West Betuwe",
@@ -20295,7 +20295,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:25:43.978940Z"
+      "generated_at": "2026-12-21T11:49:42.863701Z"
     },
     {
       "gemeente": "West Maas en Waal",
@@ -20360,7 +20360,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:25:48.883244Z"
+      "generated_at": "2026-12-21T11:49:48.353767Z"
     },
     {
       "gemeente": "Westerkwartier",
@@ -20425,7 +20425,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:25:54.789462Z"
+      "generated_at": "2026-12-21T11:49:53.573454Z"
     },
     {
       "gemeente": "Westerveld",
@@ -20490,7 +20490,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:26:00.356178Z"
+      "generated_at": "2026-12-21T11:49:58.494049Z"
     },
     {
       "gemeente": "Westervoort",
@@ -20555,7 +20555,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:26:06.013890Z"
+      "generated_at": "2026-12-21T11:50:03.472722Z"
     },
     {
       "gemeente": "Westerwolde",
@@ -20620,7 +20620,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:26:11.818001Z"
+      "generated_at": "2026-12-21T11:50:08.738005Z"
     },
     {
       "gemeente": "Westland",
@@ -20685,7 +20685,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:26:17.352644Z"
+      "generated_at": "2026-12-21T11:50:14.466119Z"
     },
     {
       "gemeente": "Weststellingwerf",
@@ -20750,7 +20750,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:26:22.681488Z"
+      "generated_at": "2026-12-21T11:50:20.293566Z"
     },
     {
       "gemeente": "Wierden",
@@ -20815,7 +20815,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:26:28.552344Z"
+      "generated_at": "2026-12-21T11:50:25.897868Z"
     },
     {
       "gemeente": "Wijchen",
@@ -20880,7 +20880,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:26:33.351364Z"
+      "generated_at": "2026-12-21T11:50:31.137761Z"
     },
     {
       "gemeente": "Wijdemeren",
@@ -20945,7 +20945,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:26:38.828072Z"
+      "generated_at": "2026-12-21T11:50:36.226269Z"
     },
     {
       "gemeente": "Wijk bij Duurstede",
@@ -21010,7 +21010,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:26:44.079850Z"
+      "generated_at": "2026-12-21T11:50:41.208897Z"
     },
     {
       "gemeente": "Winterswijk",
@@ -21075,7 +21075,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:26:49.800477Z"
+      "generated_at": "2026-12-21T11:50:46.019124Z"
     },
     {
       "gemeente": "Woensdrecht",
@@ -21140,7 +21140,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:26:54.453172Z"
+      "generated_at": "2026-12-21T11:50:51.224955Z"
     },
     {
       "gemeente": "Woerden",
@@ -21205,7 +21205,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:26:59.454001Z"
+      "generated_at": "2026-12-21T11:50:56.585925Z"
     },
     {
       "gemeente": "Wormerland",
@@ -21270,7 +21270,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:27:05.477161Z"
+      "generated_at": "2026-12-21T11:51:01.749140Z"
     },
     {
       "gemeente": "Woudenberg",
@@ -21335,7 +21335,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:27:11.474595Z"
+      "generated_at": "2026-12-21T11:51:07.196682Z"
     },
     {
       "gemeente": "Zaanstad",
@@ -21400,7 +21400,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:27:17.390023Z"
+      "generated_at": "2026-12-21T11:51:12.266440Z"
     },
     {
       "gemeente": "Zaltbommel",
@@ -21465,7 +21465,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:27:22.925769Z"
+      "generated_at": "2026-12-21T11:51:17.475976Z"
     },
     {
       "gemeente": "Zandvoort",
@@ -21530,7 +21530,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:27:27.918992Z"
+      "generated_at": "2026-12-21T11:51:22.497275Z"
     },
     {
       "gemeente": "Zeewolde",
@@ -21595,7 +21595,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:27:33.475023Z"
+      "generated_at": "2026-12-21T11:51:27.733861Z"
     },
     {
       "gemeente": "Zeist",
@@ -21660,7 +21660,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:27:39.031210Z"
+      "generated_at": "2026-12-21T11:51:33.045347Z"
     },
     {
       "gemeente": "Zevenaar",
@@ -21725,14 +21725,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:27:44.154473Z"
+      "generated_at": "2026-12-21T11:51:37.947563Z"
     },
     {
       "gemeente": "Zoetermeer",
       "slug": "zoetermeer",
       "success": true,
-      "count": 89,
-      "file_size_kb": 54.9326171875,
+      "count": 88,
+      "file_size_kb": 54.427734375,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -21746,7 +21746,7 @@
         },
         "DHL": {
           "success": true,
-          "count": 23,
+          "count": 22,
           "error": null
         },
         "DPD": {
@@ -21790,7 +21790,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:27:49.622539Z"
+      "generated_at": "2026-12-21T11:51:43.511756Z"
     },
     {
       "gemeente": "Zoeterwoude",
@@ -21855,7 +21855,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:27:54.546769Z"
+      "generated_at": "2026-12-21T11:51:48.801923Z"
     },
     {
       "gemeente": "Zuidplas",
@@ -21920,14 +21920,14 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:28:00.067578Z"
+      "generated_at": "2026-12-21T11:51:53.948977Z"
     },
     {
       "gemeente": "Zundert",
       "slug": "zundert",
       "success": true,
-      "count": 44,
-      "file_size_kb": 64.056640625,
+      "count": 43,
+      "file_size_kb": 63.5546875,
       "carrier_status": {
         "Amazon": {
           "success": true,
@@ -21941,7 +21941,7 @@
         },
         "DHL": {
           "success": true,
-          "count": 6,
+          "count": 5,
           "error": null
         },
         "DPD": {
@@ -21985,7 +21985,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:28:05.657003Z"
+      "generated_at": "2026-12-21T11:51:59.246652Z"
     },
     {
       "gemeente": "Zutphen",
@@ -22050,7 +22050,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:28:10.801385Z"
+      "generated_at": "2026-12-21T11:52:04.522762Z"
     },
     {
       "gemeente": "Zwartewaterland",
@@ -22115,7 +22115,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:28:15.619345Z"
+      "generated_at": "2026-12-21T11:52:10.138302Z"
     },
     {
       "gemeente": "Zwijndrecht",
@@ -22180,7 +22180,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:28:21.617480Z"
+      "generated_at": "2026-12-21T11:52:14.970577Z"
     },
     {
       "gemeente": "Zwolle",
@@ -22245,7 +22245,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:28:27.391535Z"
+      "generated_at": "2026-12-21T11:52:19.930770Z"
     },
     {
       "gemeente": "s-Hertogenbosch",
@@ -22310,7 +22310,7 @@
           "error": null
         }
       },
-      "generated_at": "2026-12-21T10:28:32.701925Z"
+      "generated_at": "2026-12-21T11:52:25.538290Z"
     }
   ]
 }
