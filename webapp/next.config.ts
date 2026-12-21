@@ -49,11 +49,11 @@ const nextConfig: NextConfig = {
             key: 'Content-Security-Policy',
             value: [
               "default-src 'self'",
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://va.vercel-scripts.com",
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://scripts.simpleanalyticscdn.com",
               "style-src 'self' 'unsafe-inline'",
-              "img-src 'self' data: blob: https://logo.clearbit.com https://*.tile.openstreetmap.org https://unpkg.com https://server.arcgisonline.com",
+              "img-src 'self' data: blob: https://queue.simpleanalyticscdn.com https://logo.clearbit.com https://*.tile.openstreetmap.org https://unpkg.com https://server.arcgisonline.com",
               "font-src 'self' data:",
-              "connect-src 'self' https://va.vercel-scripts.com https://*.cartocdn.com",
+              "connect-src 'self' https://queue.simpleanalyticscdn.com https://*.cartocdn.com",
               "worker-src 'self' blob:",
               "child-src 'self' blob:",
               "frame-ancestors *",
@@ -74,11 +74,11 @@ const nextConfig: NextConfig = {
             key: 'Content-Security-Policy',
             value: [
               "default-src 'self'",
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.redoc.ly https://va.vercel-scripts.com", // Required for Leaflet, Redocly, and Vercel Analytics
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.redoc.ly https://scripts.simpleanalyticscdn.com", // Required for Leaflet, Redocly, and Simple Analytics
               "style-src 'self' 'unsafe-inline'", // Required for dynamic styles
-              "img-src 'self' data: blob: https://logo.clearbit.com https://*.tile.openstreetmap.org https://unpkg.com https://server.arcgisonline.com", // map tiles + carrier logos
+              "img-src 'self' data: blob: https://queue.simpleanalyticscdn.com https://logo.clearbit.com https://*.tile.openstreetmap.org https://unpkg.com https://server.arcgisonline.com", // map tiles + carrier logos
               "font-src 'self' data:",
-              "connect-src 'self' blob: https://va.vercel-scripts.com https://api.3dbag.nl https://*.cartocdn.com", // Vercel Analytics + 3DBAG buildings + Google 3D tile glTF textures load via blob: (3D plaatsingsadvies)
+              "connect-src 'self' blob: https://queue.simpleanalyticscdn.com https://api.3dbag.nl https://*.cartocdn.com", // Simple Analytics + 3DBAG buildings + Google 3D tile glTF textures load via blob: (3D plaatsingsadvies)
               "worker-src 'self' blob:", // Required for ReDoc search workers
               "child-src 'self' blob:", // Required for ReDoc search workers
               "frame-ancestors 'none'",
