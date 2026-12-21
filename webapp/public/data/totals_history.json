@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:52:42.553635Z",
+  "updated_at": "2026-12-21T12:47:32.306237Z",
   "snapshots": [
     {
       "date": "2025-11-17",
@@ -1167,18 +1167,18 @@
       "date_from": "2026-12-21",
       "date_to": "2026-12-27",
       "totals": {
-        "total": 21434,
+        "total": 21520,
         "providers": {
           "Amazon": 1030,
           "DeBuren": 604,
-          "DHL": 4583,
+          "DHL": 4577,
           "DPD": 2234,
           "PostNL": 5074,
-          "VintedGo": 2516,
+          "VintedGo": 2517,
           "GLS": 978,
           "FedEx": 2492,
           "InPost": 1585,
-          "Budbee": 148,
+          "Budbee": 239,
           "ViaTim": 190
         }
       }
@@ -2246,18 +2246,18 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 21434,
+          "total": 21520,
           "providers": {
             "Amazon": 1030,
             "DeBuren": 604,
-            "DHL": 4583,
+            "DHL": 4577,
             "DPD": 2234,
             "PostNL": 5074,
-            "VintedGo": 2516,
+            "VintedGo": 2517,
             "GLS": 978,
             "FedEx": 2492,
             "InPost": 1585,
-            "Budbee": 148,
+            "Budbee": 239,
             "ViaTim": 190
           }
         }
@@ -7056,7 +7056,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 36,
+          "total": 37,
           "providers": {
             "DeBuren": 1,
             "DHL": 7,
@@ -7065,7 +7065,8 @@
             "VintedGo": 4,
             "ViaTim": 1,
             "FedEx": 5,
-            "InPost": 5
+            "InPost": 5,
+            "Budbee": 1
           }
         }
       ]
@@ -12035,7 +12036,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 105,
+          "total": 106,
           "providers": {
             "Amazon": 6,
             "DeBuren": 2,
@@ -12046,7 +12047,7 @@
             "ViaTim": 2,
             "FedEx": 15,
             "InPost": 5,
-            "Budbee": 2
+            "Budbee": 3
           }
         }
       ]
@@ -17814,11 +17815,11 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 725,
+          "total": 726,
           "providers": {
             "Amazon": 9,
             "DeBuren": 4,
-            "DHL": 164,
+            "DHL": 163,
             "DPD": 102,
             "PostNL": 177,
             "VintedGo": 107,
@@ -17826,7 +17827,7 @@
             "ViaTim": 3,
             "FedEx": 51,
             "InPost": 46,
-            "Budbee": 17
+            "Budbee": 19
           }
         }
       ]
@@ -20960,7 +20961,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 101,
+          "total": 103,
           "providers": {
             "Amazon": 6,
             "DeBuren": 3,
@@ -20970,7 +20971,8 @@
             "VintedGo": 10,
             "GLS": 7,
             "FedEx": 10,
-            "InPost": 12
+            "InPost": 12,
+            "Budbee": 2
           }
         }
       ]
@@ -33258,10 +33260,10 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 79,
+          "total": 78,
           "providers": {
             "Amazon": 4,
-            "DHL": 17,
+            "DHL": 16,
             "DPD": 5,
             "PostNL": 19,
             "VintedGo": 19,
@@ -54067,7 +54069,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 55,
+          "total": 56,
           "providers": {
             "Amazon": 4,
             "DeBuren": 3,
@@ -54077,7 +54079,8 @@
             "VintedGo": 4,
             "ViaTim": 1,
             "FedEx": 5,
-            "InPost": 3
+            "InPost": 3,
+            "Budbee": 1
           }
         }
       ]
@@ -64670,7 +64673,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 86,
+          "total": 89,
           "providers": {
             "Amazon": 5,
             "DeBuren": 4,
@@ -64681,7 +64684,7 @@
             "ViaTim": 2,
             "FedEx": 8,
             "InPost": 4,
-            "Budbee": 1
+            "Budbee": 4
           }
         }
       ]
@@ -65747,7 +65750,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 587,
+          "total": 606,
           "providers": {
             "Amazon": 11,
             "DeBuren": 17,
@@ -65759,7 +65762,7 @@
             "ViaTim": 4,
             "FedEx": 56,
             "InPost": 44,
-            "Budbee": 4
+            "Budbee": 23
           }
         }
       ]
@@ -80409,14 +80412,15 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 23,
+          "total": 24,
           "providers": {
             "Amazon": 1,
             "DHL": 6,
             "DPD": 2,
             "PostNL": 8,
             "GLS": 3,
-            "FedEx": 3
+            "FedEx": 3,
+            "Budbee": 1
           }
         }
       ]
@@ -83314,18 +83318,18 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 109,
+          "total": 111,
           "providers": {
             "Amazon": 5,
             "DeBuren": 2,
-            "DHL": 29,
+            "DHL": 30,
             "DPD": 11,
             "PostNL": 26,
             "VintedGo": 14,
             "ViaTim": 1,
             "FedEx": 12,
             "InPost": 7,
-            "Budbee": 2
+            "Budbee": 3
           }
         }
       ]
@@ -87954,7 +87958,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 266,
+          "total": 267,
           "providers": {
             "Amazon": 7,
             "DeBuren": 11,
@@ -87966,7 +87970,7 @@
             "ViaTim": 2,
             "FedEx": 35,
             "InPost": 15,
-            "Budbee": 6
+            "Budbee": 7
           }
         }
       ]
@@ -105425,7 +105429,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 70,
+          "total": 72,
           "providers": {
             "Amazon": 2,
             "DeBuren": 3,
@@ -105435,7 +105439,8 @@
             "VintedGo": 7,
             "ViaTim": 1,
             "FedEx": 10,
-            "InPost": 3
+            "InPost": 3,
+            "Budbee": 2
           }
         }
       ]
@@ -106501,11 +106506,11 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 277,
+          "total": 282,
           "providers": {
             "Amazon": 6,
             "DeBuren": 11,
-            "DHL": 63,
+            "DHL": 62,
             "DPD": 32,
             "PostNL": 55,
             "VintedGo": 38,
@@ -106513,7 +106518,7 @@
             "ViaTim": 1,
             "FedEx": 24,
             "InPost": 20,
-            "Budbee": 4
+            "Budbee": 10
           }
         }
       ]
@@ -109375,7 +109380,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 105,
+          "total": 106,
           "providers": {
             "Amazon": 5,
             "DeBuren": 3,
@@ -109385,7 +109390,7 @@
             "VintedGo": 15,
             "FedEx": 8,
             "InPost": 2,
-            "Budbee": 1
+            "Budbee": 2
           }
         }
       ]
@@ -110352,11 +110357,11 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 171,
+          "total": 170,
           "providers": {
             "Amazon": 3,
             "DeBuren": 6,
-            "DHL": 42,
+            "DHL": 41,
             "DPD": 20,
             "PostNL": 36,
             "VintedGo": 19,
@@ -131490,9 +131495,9 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 12,
+          "total": 11,
           "providers": {
-            "DHL": 3,
+            "DHL": 2,
             "DPD": 1,
             "PostNL": 4,
             "VintedGo": 1,
@@ -133437,14 +133442,14 @@
           "providers": {
             "Amazon": 1,
             "DeBuren": 3,
-            "DHL": 20,
+            "DHL": 19,
             "DPD": 8,
             "PostNL": 28,
             "VintedGo": 12,
             "ViaTim": 2,
             "FedEx": 13,
             "InPost": 8,
-            "Budbee": 1
+            "Budbee": 2
           }
         }
       ]
@@ -146070,7 +146075,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 49,
+          "total": 50,
           "providers": {
             "Amazon": 4,
             "DHL": 13,
@@ -146078,7 +146083,8 @@
             "PostNL": 15,
             "VintedGo": 6,
             "FedEx": 7,
-            "InPost": 1
+            "InPost": 1,
+            "Budbee": 1
           }
         }
       ]
@@ -149957,7 +149963,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 53,
+          "total": 54,
           "providers": {
             "Amazon": 3,
             "DeBuren": 2,
@@ -149966,7 +149972,8 @@
             "PostNL": 13,
             "VintedGo": 7,
             "FedEx": 9,
-            "InPost": 3
+            "InPost": 3,
+            "Budbee": 1
           }
         }
       ]
@@ -151823,7 +151830,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 114,
+          "total": 115,
           "providers": {
             "Amazon": 7,
             "DeBuren": 4,
@@ -151832,7 +151839,8 @@
             "PostNL": 29,
             "VintedGo": 14,
             "FedEx": 12,
-            "InPost": 8
+            "InPost": 8,
+            "Budbee": 1
           }
         }
       ]
@@ -154525,7 +154533,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 48,
+          "total": 50,
           "providers": {
             "DeBuren": 1,
             "DHL": 14,
@@ -154533,7 +154541,8 @@
             "PostNL": 11,
             "VintedGo": 7,
             "FedEx": 6,
-            "InPost": 4
+            "InPost": 4,
+            "Budbee": 2
           }
         }
       ]
@@ -157507,7 +157516,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 99,
+          "total": 100,
           "providers": {
             "DeBuren": 2,
             "DHL": 19,
@@ -157516,7 +157525,7 @@
             "VintedGo": 17,
             "FedEx": 16,
             "InPost": 8,
-            "Budbee": 1
+            "Budbee": 2
           }
         }
       ]
@@ -159382,7 +159391,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 43,
+          "total": 46,
           "providers": {
             "Amazon": 2,
             "DeBuren": 2,
@@ -159391,7 +159400,8 @@
             "PostNL": 15,
             "VintedGo": 3,
             "GLS": 2,
-            "FedEx": 5
+            "FedEx": 5,
+            "Budbee": 3
           }
         }
       ]
@@ -160437,7 +160447,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 116,
+          "total": 117,
           "providers": {
             "Amazon": 9,
             "DeBuren": 4,
@@ -160448,7 +160458,8 @@
             "GLS": 14,
             "ViaTim": 1,
             "FedEx": 17,
-            "InPost": 9
+            "InPost": 9,
+            "Budbee": 1
           }
         }
       ]
@@ -166264,7 +166275,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 31,
+          "total": 32,
           "providers": {
             "Amazon": 1,
             "DHL": 6,
@@ -166274,7 +166285,8 @@
             "GLS": 1,
             "ViaTim": 1,
             "FedEx": 4,
-            "InPost": 4
+            "InPost": 4,
+            "Budbee": 1
           }
         }
       ]
@@ -168189,14 +168201,14 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 29,
+          "total": 28,
           "providers": {
             "Amazon": 2,
             "DeBuren": 1,
             "DHL": 6,
             "DPD": 3,
             "PostNL": 5,
-            "VintedGo": 6,
+            "VintedGo": 5,
             "GLS": 2,
             "ViaTim": 1,
             "FedEx": 1,
@@ -171903,7 +171915,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 30,
+          "total": 32,
           "providers": {
             "Amazon": 1,
             "DeBuren": 1,
@@ -171912,7 +171924,8 @@
             "PostNL": 8,
             "VintedGo": 5,
             "FedEx": 3,
-            "InPost": 1
+            "InPost": 1,
+            "Budbee": 2
           }
         }
       ]
@@ -188240,7 +188253,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 59,
+          "total": 61,
           "providers": {
             "Amazon": 3,
             "DeBuren": 1,
@@ -188252,7 +188265,7 @@
             "ViaTim": 1,
             "FedEx": 5,
             "InPost": 2,
-            "Budbee": 1
+            "Budbee": 3
           }
         }
       ]
@@ -192229,7 +192242,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 97,
+          "total": 98,
           "providers": {
             "Amazon": 8,
             "DeBuren": 4,
@@ -192240,7 +192253,7 @@
             "ViaTim": 2,
             "FedEx": 14,
             "InPost": 7,
-            "Budbee": 1
+            "Budbee": 2
           }
         }
       ]
@@ -197062,7 +197075,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 58,
+          "total": 59,
           "providers": {
             "Amazon": 3,
             "DeBuren": 1,
@@ -197071,7 +197084,8 @@
             "PostNL": 11,
             "VintedGo": 11,
             "FedEx": 6,
-            "InPost": 7
+            "InPost": 7,
+            "Budbee": 1
           }
         }
       ]
@@ -216723,14 +216737,14 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 63,
+          "total": 64,
           "providers": {
             "Amazon": 1,
             "DeBuren": 3,
             "DHL": 18,
             "DPD": 7,
             "PostNL": 14,
-            "VintedGo": 4,
+            "VintedGo": 5,
             "GLS": 4,
             "ViaTim": 1,
             "FedEx": 7,
@@ -220491,7 +220505,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 38,
+          "total": 41,
           "providers": {
             "DeBuren": 1,
             "DHL": 12,
@@ -220499,7 +220513,8 @@
             "PostNL": 13,
             "VintedGo": 4,
             "FedEx": 4,
-            "InPost": 1
+            "InPost": 1,
+            "Budbee": 3
           }
         }
       ]
@@ -224434,7 +224449,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 30,
+          "total": 31,
           "providers": {
             "Amazon": 2,
             "DHL": 4,
@@ -224443,7 +224458,8 @@
             "VintedGo": 5,
             "ViaTim": 2,
             "FedEx": 2,
-            "InPost": 3
+            "InPost": 3,
+            "Budbee": 1
           }
         }
       ]
@@ -228057,7 +228073,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 50,
+          "total": 51,
           "providers": {
             "Amazon": 2,
             "DeBuren": 1,
@@ -228068,7 +228084,8 @@
             "GLS": 6,
             "ViaTim": 1,
             "FedEx": 6,
-            "InPost": 3
+            "InPost": 3,
+            "Budbee": 1
           }
         }
       ]
@@ -229976,7 +229993,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 55,
+          "total": 57,
           "providers": {
             "Amazon": 1,
             "DeBuren": 1,
@@ -229985,7 +230002,8 @@
             "PostNL": 13,
             "VintedGo": 7,
             "FedEx": 10,
-            "InPost": 7
+            "InPost": 7,
+            "Budbee": 2
           }
         }
       ]
@@ -235986,18 +236004,18 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 649,
+          "total": 660,
           "providers": {
             "Amazon": 6,
             "DeBuren": 25,
-            "DHL": 154,
+            "DHL": 155,
             "DPD": 72,
             "PostNL": 154,
             "VintedGo": 90,
             "ViaTim": 9,
             "FedEx": 76,
             "InPost": 57,
-            "Budbee": 6
+            "Budbee": 16
           }
         }
       ]
@@ -240395,7 +240413,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 62,
+          "total": 63,
           "providers": {
             "Amazon": 2,
             "DeBuren": 1,
@@ -240404,7 +240422,8 @@
             "PostNL": 17,
             "VintedGo": 9,
             "FedEx": 6,
-            "InPost": 5
+            "InPost": 5,
+            "Budbee": 1
           }
         }
       ]
@@ -265106,7 +265125,7 @@
           "providers": {
             "Amazon": 8,
             "DeBuren": 7,
-            "DHL": 55,
+            "DHL": 54,
             "DPD": 25,
             "PostNL": 58,
             "VintedGo": 32,
@@ -265114,7 +265133,7 @@
             "ViaTim": 2,
             "FedEx": 36,
             "InPost": 22,
-            "Budbee": 2
+            "Budbee": 3
           }
         }
       ]
@@ -272756,7 +272775,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 328,
+          "total": 329,
           "providers": {
             "Amazon": 6,
             "DeBuren": 9,
@@ -272768,7 +272787,7 @@
             "ViaTim": 5,
             "FedEx": 35,
             "InPost": 21,
-            "Budbee": 3
+            "Budbee": 4
           }
         }
       ]
@@ -282451,11 +282470,11 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 155,
+          "total": 154,
           "providers": {
             "Amazon": 10,
             "DeBuren": 5,
-            "DHL": 33,
+            "DHL": 32,
             "DPD": 13,
             "PostNL": 32,
             "VintedGo": 17,
@@ -285363,7 +285382,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 65,
+          "total": 68,
           "providers": {
             "DeBuren": 2,
             "DHL": 16,
@@ -285371,7 +285390,8 @@
             "PostNL": 19,
             "VintedGo": 8,
             "FedEx": 10,
-            "InPost": 3
+            "InPost": 3,
+            "Budbee": 3
           }
         }
       ]
@@ -289043,7 +289063,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 85,
+          "total": 86,
           "providers": {
             "Amazon": 7,
             "DeBuren": 2,
@@ -289053,7 +289073,7 @@
             "VintedGo": 11,
             "FedEx": 8,
             "InPost": 11,
-            "Budbee": 2
+            "Budbee": 3
           }
         }
       ]
@@ -289921,13 +289941,14 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 13,
+          "total": 15,
           "providers": {
             "DHL": 3,
             "PostNL": 5,
             "VintedGo": 3,
             "FedEx": 1,
-            "InPost": 1
+            "InPost": 1,
+            "Budbee": 2
           }
         }
       ]
@@ -297405,14 +297426,15 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 12,
+          "total": 13,
           "providers": {
             "Amazon": 1,
             "DHL": 3,
             "DPD": 1,
             "PostNL": 4,
             "VintedGo": 2,
-            "InPost": 1
+            "InPost": 1,
+            "Budbee": 1
           }
         }
       ]
@@ -302159,7 +302181,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 131,
+          "total": 132,
           "providers": {
             "Amazon": 10,
             "DeBuren": 3,
@@ -302170,7 +302192,8 @@
             "GLS": 9,
             "ViaTim": 1,
             "FedEx": 15,
-            "InPost": 9
+            "InPost": 9,
+            "Budbee": 1
           }
         }
       ]
@@ -305960,7 +305983,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 132,
+          "total": 133,
           "providers": {
             "Amazon": 1,
             "DeBuren": 4,
@@ -305971,7 +305994,7 @@
             "ViaTim": 2,
             "FedEx": 19,
             "InPost": 12,
-            "Budbee": 1
+            "Budbee": 2
           }
         }
       ]
@@ -321978,7 +322001,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 88,
+          "total": 90,
           "providers": {
             "DeBuren": 3,
             "DHL": 22,
@@ -321988,7 +322011,7 @@
             "ViaTim": 1,
             "FedEx": 11,
             "InPost": 6,
-            "Budbee": 1
+            "Budbee": 3
           }
         }
       ]
@@ -325806,7 +325829,7 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 75,
+          "total": 76,
           "providers": {
             "Amazon": 6,
             "DeBuren": 2,
@@ -325815,7 +325838,8 @@
             "PostNL": 17,
             "VintedGo": 8,
             "FedEx": 9,
-            "InPost": 6
+            "InPost": 6,
+            "Budbee": 1
           }
         }
       ]
@@ -329793,14 +329817,14 @@
           "week_label": "2026-W52",
           "date_from": "2026-12-21",
           "date_to": "2026-12-27",
-          "total": 160,
+          "total": 161,
           "providers": {
             "Amazon": 4,
             "DeBuren": 2,
             "DHL": 38,
             "DPD": 19,
             "PostNL": 44,
-            "VintedGo": 18,
+            "VintedGo": 19,
             "FedEx": 22,
             "InPost": 11,
             "Budbee": 2
@@ -330428,19 +330452,19 @@
       "weeks": 54
     },
     "change": {
-      "total": 2854,
+      "total": 2940,
       "providers": {
-        "FedEx": 154,
-        "Amazon": -43,
-        "ViaTim": -58,
-        "GLS": 3,
-        "PostNL": 97,
-        "InPost": 421,
+        "DHL": -143,
         "DeBuren": 45,
-        "DHL": -137,
+        "Budbee": 2,
+        "ViaTim": -58,
         "DPD": -55,
-        "VintedGo": 2516,
-        "Budbee": -89
+        "GLS": 3,
+        "FedEx": 154,
+        "InPost": 421,
+        "VintedGo": 2517,
+        "PostNL": 97,
+        "Amazon": -43
       }
     }
   }

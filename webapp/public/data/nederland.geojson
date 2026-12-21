@@ -3,8 +3,8 @@
   "metadata": {
     "gemeente": "Nederland",
     "slug": "nederland",
-    "generated_at": "2026-12-21T11:52:26.847056Z",
-    "total_points": 21434,
+    "generated_at": "2026-12-21T12:47:16.671479Z",
+    "total_points": 21520,
     "providers": [
       "Amazon",
       "Budbee",
@@ -28,14 +28,14 @@
     "provider_stats": {
       "Amazon": 1030,
       "DeBuren": 604,
-      "DHL": 4583,
+      "DHL": 4577,
       "DPD": 2234,
       "PostNL": 5074,
-      "VintedGo": 2516,
+      "VintedGo": 2517,
       "GLS": 978,
       "FedEx": 2492,
       "InPost": 1585,
-      "Budbee": 148,
+      "Budbee": 239,
       "ViaTim": 190
     }
   },
@@ -4261,6 +4261,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.6604493,
+          52.1515516
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.1515516,
+        "longitude": 4.6604493,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.344841764065729,
           52.1129834016521
         ]
@@ -4574,6 +4598,30 @@
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4041149,
+          52.1444544
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.1444544,
+        "longitude": 4.4041149,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
       }
     },
     {
@@ -11549,6 +11597,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.4005617,
+          51.9183063
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9183063,
+        "longitude": 4.4005617,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.933244884046379,
           52.57947290601536
         ]
@@ -14845,38 +14917,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.4135201,
-          51.8257857
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Intertoys Oud-Beijerland",
-        "straatNaam": "Veilingpassage",
-        "straatNr": "20",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 51.8257857,
-        "longitude": 4.4135201,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "12:00 - 17:30",
-          "di": "09:30 - 17:30",
-          "wo": "09:30 - 17:30",
-          "do": "09:30 - 17:30",
-          "vr": "09:30 - 20:00",
-          "za": "09:00 - 17:00",
-          "zo": "gesloten"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.421140182196691,
           51.8240319276947
         ]
@@ -16907,6 +16947,30 @@
         "bezettingsgraad": 50,
         "latitude": 51.72985,
         "longitude": 4.43997,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2811234,
+          51.7936409
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.7936409,
+        "longitude": 4.2811234,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -23749,6 +23813,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.487424,
+          52.0607936
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0607936,
+        "longitude": 4.487424,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4765621,
+          52.0437557
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0437557,
+        "longitude": 4.4765621,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.56856936,
           52.31420458
         ]
@@ -26509,6 +26621,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.6029158,
+          51.9361074
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9361074,
+        "longitude": 4.6029158,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.040778,
           51.657032
         ]
@@ -27358,6 +27494,30 @@
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.0397032,
+          51.6564873
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.6564873,
+        "longitude": 5.0397032,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
       }
     },
     {
@@ -52477,6 +52637,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.7094666,
+          52.0216439
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0216439,
+        "longitude": 4.7094666,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7043521,
+          52.0319236
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0319236,
+        "longitude": 4.7043521,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.1324947,
           51.8382601
         ]
@@ -54787,6 +54995,30 @@
         "bezettingsgraad": 50,
         "latitude": 51.914223,
         "longitude": 4.101138,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.1450626,
+          51.8305472
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.8305472,
+        "longitude": 4.1450626,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -67213,6 +67445,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.0892241,
+          52.1134249
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.1134249,
+        "longitude": 5.0892241,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.3907767,
           51.8570593
         ]
@@ -78421,6 +78677,78 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.3626725,
+          52.0678084
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0678084,
+        "longitude": 4.3626725,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.359468,
+          52.0756322
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0756322,
+        "longitude": 4.359468,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3829239,
+          52.0873563
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0873563,
+        "longitude": 4.3829239,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.394151,
           51.5119873
         ]
@@ -80267,6 +80595,38 @@
         "bezettingsgraad": 50,
         "latitude": 52.030365,
         "longitude": 5.645179,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "00:00 - 23:59",
+          "di": "00:00 - 23:59",
+          "wo": "00:00 - 23:59",
+          "do": "00:00 - 23:59",
+          "vr": "00:00 - 23:59",
+          "za": "00:00 - 23:59",
+          "zo": "00:00 - 23:59"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.645713904042717,
+          52.030036447270014
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Pakketautomaat GAMMA Ede",
+        "straatNaam": "Lorentzstraat",
+        "straatNr": "3",
+        "vervoerder": "DHL",
+        "puntType": "packStation",
+        "bezettingsgraad": 50,
+        "latitude": 52.030036447270014,
+        "longitude": 5.645713904042717,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": {
@@ -82699,6 +83059,30 @@
         "bezettingsgraad": 50,
         "latitude": 52.0385675,
         "longitude": 5.656744585,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6470369,
+          52.0307453
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee Box",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0307453,
+        "longitude": 5.6470369,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -102517,6 +102901,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.268001,
+          51.702972
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Job2start",
+        "straatNaam": "Kasteleinenkampweg 12",
+        "straatNr": "",
+        "vervoerder": "VintedGo",
+        "puntType": "parcel_shop",
+        "bezettingsgraad": 50,
+        "latitude": 51.702972,
+        "longitude": 5.268001,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.3141307,
           51.7048693
         ]
@@ -112275,6 +112683,30 @@
         "bezettingsgraad": 50,
         "latitude": 52.16629,
         "longitude": 4.505938,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4531402,
+          52.1511347
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.1511347,
+        "longitude": 4.4531402,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -130277,6 +130709,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.342741,
+          51.908443
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Pakketautomaat Basic-Fit Vlaarding",
+        "straatNaam": "Hoogstraat",
+        "straatNr": "219",
+        "vervoerder": "DHL",
+        "puntType": "packStation",
+        "bezettingsgraad": 50,
+        "latitude": 51.908443,
+        "longitude": 4.342741,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "00:00 - 23:59",
+          "di": "00:00 - 23:59",
+          "wo": "00:00 - 23:59",
+          "do": "00:00 - 23:59",
+          "vr": "00:00 - 23:59",
+          "za": "00:00 - 23:59",
+          "zo": "00:00 - 23:59"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.315241398256057,
           51.912046694837436
         ]
@@ -130621,38 +131085,6 @@
           "vr": "11:00 - 18:00",
           "za": "11:00 - 17:00",
           "zo": "gesloten"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.342741,
-          51.908443
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Pakketautomaat Basic-Fit Vlaarding",
-        "straatNaam": "Hoogstraat",
-        "straatNr": "219",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 51.908443,
-        "longitude": 4.342741,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "00:00 - 23:59",
-          "di": "00:00 - 23:59",
-          "wo": "00:00 - 23:59",
-          "do": "00:00 - 23:59",
-          "vr": "00:00 - 23:59",
-          "za": "00:00 - 23:59",
-          "zo": "00:00 - 23:59"
         }
       }
     },
@@ -131915,6 +132347,78 @@
         "bezettingsgraad": 50,
         "latitude": 51.91535,
         "longitude": 4.31184,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.315933,
+          51.9095935
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9095935,
+        "longitude": 4.315933,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.34011,
+          51.9102755
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9102755,
+        "longitude": 4.34011,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3459556,
+          51.9323146
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9323146,
+        "longitude": 4.3459556,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -133997,6 +134501,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.049641,
+          51.4915245
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.4915245,
+        "longitude": 4.049641,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.036951724,
           51.8894272
         ]
@@ -135648,7 +136176,7 @@
         "openingstijden": {
           "ma": "09:00 - 18:00",
           "di": "09:00 - 18:00",
-          "wo": "gesloten",
+          "wo": "09:00 - 18:00",
           "do": "09:00 - 18:00",
           "vr": "09:00 - 18:00",
           "za": "09:00 - 17:00",
@@ -136214,12 +136742,12 @@
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": {
-          "ma": "09:00 - 18:00",
-          "di": "09:00 - 18:00",
-          "wo": "09:00 - 18:00",
-          "do": "09:00 - 18:00",
-          "vr": "09:00 - 18:00",
-          "za": "09:00 - 18:00",
+          "ma": "10:00 - 18:00",
+          "di": "10:00 - 18:00",
+          "wo": "10:00 - 18:00",
+          "do": "10:00 - 18:00",
+          "vr": "10:00 - 18:00",
+          "za": "10:00 - 17:00",
           "zo": "gesloten"
         }
       }
@@ -136747,6 +137275,54 @@
         "bezettingsgraad": 50,
         "latitude": 51.92296,
         "longitude": 4.254,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2402395,
+          51.9290068
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9290068,
+        "longitude": 4.2402395,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2609752,
+          51.9184869
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9184869,
+        "longitude": 4.2609752,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -147789,38 +148365,6 @@
           "vr": "08:30 - 20:00",
           "za": "08:30 - 18:00",
           "zo": "10:00 - 18:00"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.1374625,
-          51.4841777
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Shoeby Hilvarenbeek",
-        "straatNaam": "Diessenseweg",
-        "straatNr": "2",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 51.4841777,
-        "longitude": 5.1374625,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "12:00 - 18:00",
-          "di": "09:30 - 18:00",
-          "wo": "09:30 - 18:00",
-          "do": "09:30 - 18:00",
-          "vr": "09:30 - 20:00",
-          "za": "09:30 - 17:00",
-          "zo": "gesloten"
         }
       }
     },
@@ -170444,7 +170988,7 @@
       "properties": {
         "type": "pakketpunt",
         "locatieNaam": "A.S.ARCHIVE.",
-        "straatNaam": "Medemblikkerweg 6c",
+        "straatNaam": "Westrak 80H",
         "straatNr": "",
         "vervoerder": "InPost",
         "puntType": "servicepunt",
@@ -176765,6 +177309,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.4839702,
+          52.5201082
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.5201082,
+        "longitude": 5.4839702,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.78860725,
           51.76117646
         ]
@@ -179182,6 +179750,30 @@
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4392041,
+          52.2091791
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.2091791,
+        "longitude": 4.4392041,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
       }
     },
     {
@@ -182913,7 +183505,7 @@
           "ma": "07:30 - 20:00",
           "di": "07:30 - 20:00",
           "wo": "07:30 - 20:00",
-          "do": "07:30 - 20:00",
+          "do": "07:30 - 18:00",
           "vr": "07:30 - 20:00",
           "za": "07:30 - 18:00",
           "zo": "gesloten"
@@ -191462,6 +192054,54 @@
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5805918,
+          52.9886814
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.9886814,
+        "longitude": 6.5805918,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5603633,
+          52.9978532
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.9978532,
+        "longitude": 6.5603633,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
       }
     },
     {
@@ -213077,6 +213717,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.1018568,
+          52.0504929
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0504929,
+        "longitude": 6.1018568,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.314086052461084,
           51.97360161244637
         ]
@@ -218163,6 +218827,54 @@
         "bezettingsgraad": 50,
         "latitude": 51.8756,
         "longitude": 4.5618,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.6052401,
+          51.8842605
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.8842605,
+        "longitude": 4.6052401,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.5988311,
+          51.8700642
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.8700642,
+        "longitude": 4.5988311,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -228917,30 +229629,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.0350191,
-          52.2369374
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Kringloop T' Vosje",
-        "straatNaam": "Hoofdstraat 152",
-        "straatNr": "",
-        "vervoerder": "VintedGo",
-        "puntType": "locker",
-        "bezettingsgraad": 50,
-        "latitude": 52.2369374,
-        "longitude": 7.0350191,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.0331104,
           52.2398732
         ]
@@ -232557,38 +233245,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.639268398284912,
-          52.307376861572266
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Intertoys Hoofddorp Floriande",
-        "straatNaam": "Almkerkplein",
-        "straatNr": "56",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 52.307376861572266,
-        "longitude": 4.639268398284912,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "11:00 - 18:00",
-          "di": "09:00 - 18:00",
-          "wo": "09:00 - 18:00",
-          "do": "09:00 - 18:00",
-          "vr": "09:00 - 18:00",
-          "za": "09:00 - 17:00",
-          "zo": "gesloten"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.666563987731934,
           52.28757095336914
         ]
@@ -233133,6 +233789,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.7715383,
+          52.3337568
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Pakketautomaat Basic-Fit Sloterweg",
+        "straatNaam": "Sloterweg",
+        "straatNr": "301",
+        "vervoerder": "DHL",
+        "puntType": "packStation",
+        "bezettingsgraad": 50,
+        "latitude": 52.3337568,
+        "longitude": 4.7715383,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "00:00 - 23:59",
+          "di": "00:00 - 23:59",
+          "wo": "00:00 - 23:59",
+          "do": "00:00 - 23:59",
+          "vr": "00:00 - 23:59",
+          "za": "00:00 - 23:59",
+          "zo": "00:00 - 23:59"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.627653982186341,
           52.334073026364045
         ]
@@ -233413,38 +234101,6 @@
           "vr": "08:30 - 18:00",
           "za": "09:00 - 16:00",
           "zo": "gesloten"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.7715383,
-          52.3337568
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Pakketautomaat Basic-Fit Sloterweg",
-        "straatNaam": "Sloterweg",
-        "straatNr": "301",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 52.3337568,
-        "longitude": 4.7715383,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "00:00 - 23:59",
-          "di": "00:00 - 23:59",
-          "wo": "00:00 - 23:59",
-          "do": "00:00 - 23:59",
-          "vr": "00:00 - 23:59",
-          "za": "00:00 - 23:59",
-          "zo": "00:00 - 23:59"
         }
       }
     },
@@ -272965,6 +273621,462 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.3142154,
+          52.0555324
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0555324,
+        "longitude": 4.3142154,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3238004,
+          52.1048078
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.1048078,
+        "longitude": 4.3238004,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2964465,
+          52.0853121
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0853121,
+        "longitude": 4.2964465,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2345731,
+          52.052702
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.052702,
+        "longitude": 4.2345731,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.250683,
+          52.0546629
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0546629,
+        "longitude": 4.250683,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2654353,
+          52.0347384
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0347384,
+        "longitude": 4.2654353,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3183633,
+          52.0736747
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0736747,
+        "longitude": 4.3183633,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2762557,
+          52.1041557
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.1041557,
+        "longitude": 4.2762557,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2956656,
+          52.0798391
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0798391,
+        "longitude": 4.2956656,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3205504,
+          52.0902911
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0902911,
+        "longitude": 4.3205504,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3042121,
+          52.0919202
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0919202,
+        "longitude": 4.3042121,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3130761,
+          52.0765773
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0765773,
+        "longitude": 4.3130761,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2877098,
+          52.1118293
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.1118293,
+        "longitude": 4.2877098,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.287995,
+          52.0304458
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0304458,
+        "longitude": 4.287995,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3223052,
+          52.0706734
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0706734,
+        "longitude": 4.3223052,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3284837,
+          52.0610227
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0610227,
+        "longitude": 4.3284837,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2898252,
+          52.0682991
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0682991,
+        "longitude": 4.2898252,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2818138,
+          52.0660039
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0660039,
+        "longitude": 4.2818138,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2452611,
+          52.0663054
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0663054,
+        "longitude": 4.2452611,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.5492006,
           51.8519272
         ]
@@ -302757,6 +303869,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.4513471,
+          51.4350291
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.4350291,
+        "longitude": 5.4513471,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.4460001837565954,
           52.12524644397337
         ]
@@ -303091,6 +304227,54 @@
         "bezettingsgraad": 50,
         "latitude": 52.12538,
         "longitude": 4.44633,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4488444,
+          52.1266054
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.1266054,
+        "longitude": 4.4488444,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4616066,
+          52.1421408
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.1421408,
+        "longitude": 4.4616066,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -325013,6 +326197,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.42224,
+          52.1934073
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.1934073,
+        "longitude": 4.42224,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.0814224,
           52.005099
         ]
@@ -326699,6 +327907,54 @@
         "bezettingsgraad": 50,
         "latitude": 52.04131,
         "longitude": 5.077414,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.0856178,
+          52.0056483
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0056483,
+        "longitude": 5.0856178,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.0806175,
+          52.0284828
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0284828,
+        "longitude": 5.0806175,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -366981,38 +368237,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.902024539064065,
-          52.35435303056389
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Tabak van wous",
-        "straatNaam": "van Woustraat",
-        "straatNr": "99-H",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 52.35435303056389,
-        "longitude": 4.902024539064065,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "09:00 - 22:00",
-          "di": "09:00 - 22:00",
-          "wo": "09:00 - 22:00",
-          "do": "09:00 - 22:00",
-          "vr": "09:00 - 22:00",
-          "za": "09:00 - 22:00",
-          "zo": "10:00 - 22:00"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.884192995789197,
           52.384286534052585
         ]
@@ -367741,6 +368965,38 @@
           "vr": "09:00 - 22:00",
           "za": "09:00 - 22:00",
           "zo": "09:00 - 22:00"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9361657,
+          52.3636203
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Medina Wasserij en Travel",
+        "straatNaam": "Javastraat",
+        "straatNr": "92-H",
+        "vervoerder": "DHL",
+        "puntType": "parcelShop",
+        "bezettingsgraad": 50,
+        "latitude": 52.3636203,
+        "longitude": 4.9361657,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "09:00 - 18:00",
+          "di": "09:00 - 18:00",
+          "wo": "09:00 - 18:00",
+          "do": "09:00 - 18:00",
+          "vr": "09:00 - 18:00",
+          "za": "09:00 - 18:00",
+          "zo": "10:00 - 19:00"
         }
       }
     },
@@ -368893,38 +370149,6 @@
           "vr": "10:00 - 18:00",
           "za": "10:00 - 16:00",
           "zo": "gesloten"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.9361657,
-          52.3636203
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Medina Wasserij en Travel",
-        "straatNaam": "Javastraat",
-        "straatNr": "92-H",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 52.3636203,
-        "longitude": 4.9361657,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "09:00 - 18:00",
-          "di": "09:00 - 18:00",
-          "wo": "09:00 - 18:00",
-          "do": "09:00 - 18:00",
-          "vr": "09:00 - 18:00",
-          "za": "09:00 - 18:00",
-          "zo": "10:00 - 19:00"
         }
       }
     },
@@ -384941,6 +386165,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.89785,
+          52.3655713
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.3655713,
+        "longitude": 4.89785,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8796954,
+          52.357133
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.357133,
+        "longitude": 4.8796954,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.7530369,
           52.6499248
         ]
@@ -388715,6 +389987,30 @@
         "bezettingsgraad": 50,
         "latitude": 51.87108,
         "longitude": 4.64513,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.6579181,
+          51.8638698
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.8638698,
+        "longitude": 4.6579181,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -395013,6 +396309,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.8681141,
+          51.7248211
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee Pakketkluis",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.7248211,
+        "longitude": 5.8681141,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.06648312,
           51.54340802
         ]
@@ -396653,6 +397973,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.0032359,
+          51.5772467
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Pakketautomaat Lidl Heyhoef",
+        "straatNaam": "Heyhoefpromenade",
+        "straatNr": "115",
+        "vervoerder": "DHL",
+        "puntType": "packStation",
+        "bezettingsgraad": 50,
+        "latitude": 51.5772467,
+        "longitude": 5.0032359,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "07:30 - 21:00",
+          "di": "07:30 - 21:00",
+          "wo": "07:30 - 21:00",
+          "do": "07:30 - 21:00",
+          "vr": "07:30 - 22:00",
+          "za": "07:00 - 21:00",
+          "zo": "08:00 - 20:00"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.029854046382452,
           51.58828673176193
         ]
@@ -396973,38 +398325,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.0032359,
-          51.5772467
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Pakketautomaat Lidl Heyhoef",
-        "straatNaam": "Heyhoefpromenade",
-        "straatNr": "115",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 51.5772467,
-        "longitude": 5.0032359,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "07:30 - 21:00",
-          "di": "07:30 - 21:00",
-          "wo": "07:30 - 21:00",
-          "do": "07:30 - 21:00",
-          "vr": "07:30 - 22:00",
-          "za": "07:00 - 21:00",
-          "zo": "08:00 - 20:00"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.1450598,
           51.6106743
         ]
@@ -397093,38 +398413,6 @@
           "vr": "00:00 - 23:59",
           "za": "00:00 - 23:59",
           "zo": "00:00 - 23:59"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.145296,
-          51.589618
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Shell Tankstation Berkel Enschot",
-        "straatNaam": "Durendaelweg",
-        "straatNr": "14",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 51.589618,
-        "longitude": 5.145296,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "08:00 - 19:00",
-          "di": "08:00 - 19:00",
-          "wo": "08:00 - 19:00",
-          "do": "08:00 - 19:00",
-          "vr": "08:00 - 19:00",
-          "za": "08:00 - 19:00",
-          "zo": "10:00 - 19:00"
         }
       }
     },
@@ -403155,6 +404443,30 @@
         "bezettingsgraad": 50,
         "latitude": 51.57629,
         "longitude": 5.03973,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.0545188,
+          51.5700917
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.5700917,
+        "longitude": 5.0545188,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -426901,6 +428213,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.4601443,
+          51.8880888
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Pakketautomaat Basic-Fit Plompert",
+        "straatNaam": "Plompertstraat",
+        "straatNr": "90",
+        "vervoerder": "DHL",
+        "puntType": "packStation",
+        "bezettingsgraad": 50,
+        "latitude": 51.8880888,
+        "longitude": 4.4601443,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "00:00 - 23:59",
+          "di": "00:00 - 23:59",
+          "wo": "00:00 - 23:59",
+          "do": "00:00 - 23:59",
+          "vr": "00:00 - 23:59",
+          "za": "00:00 - 23:59",
+          "zo": "00:00 - 23:59"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.469334,
           51.883411
         ]
@@ -441405,6 +442749,246 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.4618906,
+          51.927013
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.927013,
+        "longitude": 4.4618906,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4589282,
+          51.904062
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.904062,
+        "longitude": 4.4589282,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4725887,
+          51.9211331
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9211331,
+        "longitude": 4.4725887,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2501255,
+          51.904494
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.904494,
+        "longitude": 4.2501255,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4768274,
+          51.9190873
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9190873,
+        "longitude": 4.4768274,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4944163,
+          51.9591457
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9591457,
+        "longitude": 4.4944163,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4889151,
+          51.9282128
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9282128,
+        "longitude": 4.4889151,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.5014914,
+          51.9287031
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9287031,
+        "longitude": 4.5014914,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4798332,
+          51.9365256
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9365256,
+        "longitude": 4.4798332,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4695092,
+          51.9164088
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9164088,
+        "longitude": 4.4695092,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.079165,
           52.720005
         ]
@@ -455229,6 +456813,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.6299507,
+          51.8940297
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.8940297,
+        "longitude": 4.6299507,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.280797965,
           52.28980475
         ]
@@ -456078,6 +457686,30 @@
           "za": "00:00 - 23:59",
           "zo": "00:00 - 23:59"
         }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0209552,
+          51.9484411
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9484411,
+        "longitude": 6.0209552,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
       }
     },
     {
@@ -465109,6 +466741,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.202405,
+          52.1399126
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.1399126,
+        "longitude": 6.202405,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.972808,
           50.958472
         ]
@@ -473029,6 +474685,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.8147881,
+          51.9611931
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Lokaal 29",
+        "straatNaam": "Kerkstraat 29",
+        "straatNr": "",
+        "vervoerder": "VintedGo",
+        "puntType": "parcel_shop",
+        "bezettingsgraad": 50,
+        "latitude": 51.9611931,
+        "longitude": 5.8147881,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.86012201,
           51.9157545
         ]
@@ -479213,6 +480893,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.5300615,
+          52.0117946
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0117946,
+        "longitude": 4.5300615,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4608545,
+          51.9812663
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9812663,
+        "longitude": 4.4608545,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.249763,
           51.465814
         ]
@@ -481309,6 +483037,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.472549,
+          51.5526931
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "DESTIL Roosendaal",
+        "straatNaam": "Bosstraat",
+        "straatNr": "34",
+        "vervoerder": "DHL",
+        "puntType": "parcelShop",
+        "bezettingsgraad": 50,
+        "latitude": 51.5526931,
+        "longitude": 4.472549,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": {
+          "ma": "07:30 - 16:30",
+          "di": "07:30 - 16:30",
+          "wo": "07:30 - 16:30",
+          "do": "07:30 - 16:30",
+          "vr": "07:30 - 16:30",
+          "za": "gesloten",
+          "zo": "gesloten"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.4911213,
           51.5266247
         ]
@@ -481365,38 +483125,6 @@
           "vr": "00:00 - 23:59",
           "za": "00:00 - 23:59",
           "zo": "00:00 - 23:59"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.472549,
-          51.5526931
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "DESTIL Roosendaal",
-        "straatNaam": "Bosstraat",
-        "straatNr": "34",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 51.5526931,
-        "longitude": 4.472549,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "07:30 - 16:30",
-          "di": "07:30 - 16:30",
-          "wo": "07:30 - 16:30",
-          "do": "07:30 - 16:30",
-          "vr": "07:30 - 16:30",
-          "za": "gesloten",
-          "zo": "gesloten"
         }
       }
     },
@@ -483163,38 +484891,6 @@
         "bezettingsgraad": 50,
         "latitude": 51.49205780029297,
         "longitude": 4.276620388031006,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "00:00 - 23:59",
-          "di": "00:00 - 23:59",
-          "wo": "00:00 - 23:59",
-          "do": "00:00 - 23:59",
-          "vr": "00:00 - 23:59",
-          "za": "00:00 - 23:59",
-          "zo": "00:00 - 23:59"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.2792707,
-          51.5291296
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Pakketautomaat Lidl Halsteren",
-        "straatNaam": "Nijverheidsweg",
-        "straatNr": "8",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 51.5291296,
-        "longitude": 4.2792707,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": {
@@ -495221,6 +496917,78 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.3455389,
+          51.9819273
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9819273,
+        "longitude": 4.3455389,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3529355,
+          51.9966074
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.9966074,
+        "longitude": 4.3529355,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3584351,
+          52.0131495
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0131495,
+        "longitude": 4.3584351,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.001279515231794,
           52.882457502402445
         ]
@@ -504789,6 +506557,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.1645118,
+          52.0002866
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0002866,
+        "longitude": 4.1645118,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.52086775,
           52.1658493
         ]
@@ -509107,6 +510899,30 @@
         "bezettingsgraad": 50,
         "latitude": 53.16536,
         "longitude": 6.36036,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3905223,
+          53.1625774
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 53.1625774,
+        "longitude": 6.3905223,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -523949,38 +525765,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.143613710175739,
-          51.36160277029422
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Pakketautomaat Lidl Blerick",
-        "straatNaam": "Prins Mauritsstraat",
-        "straatNr": "17",
-        "vervoerder": "DHL",
-        "puntType": "packStation",
-        "bezettingsgraad": 50,
-        "latitude": 51.36160277029422,
-        "longitude": 6.143613710175739,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "00:00 - 23:59",
-          "di": "00:00 - 23:59",
-          "wo": "00:00 - 23:59",
-          "do": "00:00 - 23:59",
-          "vr": "00:00 - 23:59",
-          "za": "00:00 - 23:59",
-          "zo": "00:00 - 23:59"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.145885053,
           51.36632338
         ]
@@ -537565,6 +539349,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.6278914,
+          52.3838535
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.3838535,
+        "longitude": 4.6278914,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.3879947,
           52.04039467
         ]
@@ -538622,6 +540430,78 @@
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3909462,
+          52.0052856
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0052856,
+        "longitude": 4.3909462,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4336877,
+          52.0194313
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0194313,
+        "longitude": 4.4336877,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3915321,
+          52.0452384
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 52.0452384,
+        "longitude": 4.3915321,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
       }
     },
     {
@@ -550283,6 +552163,30 @@
         "bezettingsgraad": 50,
         "latitude": 51.86204,
         "longitude": 4.235634,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3186788,
+          51.8331727
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 51.8331727,
+        "longitude": 4.3186788,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
@@ -574037,38 +575941,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.552654,
-          53.22478
-        ]
-      },
-      "properties": {
-        "type": "pakketpunt",
-        "locatieNaam": "Copyright Kerklaan",
-        "straatNaam": "Kerklaan",
-        "straatNr": "49-51",
-        "vervoerder": "DHL",
-        "puntType": "parcelShop",
-        "bezettingsgraad": 50,
-        "latitude": 53.22478,
-        "longitude": 6.552654,
-        "canPickup": true,
-        "canDropoff": true,
-        "openingstijden": {
-          "ma": "10:00 - 22:00",
-          "di": "10:00 - 22:00",
-          "wo": "10:00 - 22:00",
-          "do": "10:00 - 22:00",
-          "vr": "10:00 - 22:00",
-          "za": "10:00 - 18:00",
-          "zo": "17:00 - 20:00"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.5426857,
           53.2298556
         ]
@@ -580099,6 +581971,150 @@
         "bezettingsgraad": 50,
         "latitude": 53.22519,
         "longitude": 6.528605,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5444855,
+          53.2294286
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 53.2294286,
+        "longitude": 6.5444855,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5560168,
+          53.2133653
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 53.2133653,
+        "longitude": 6.5560168,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5624766,
+          53.2248136
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 53.2248136,
+        "longitude": 6.5624766,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5607057,
+          53.2164907
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 53.2164907,
+        "longitude": 6.5607057,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5393234,
+          53.2340856
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "",
+        "straatNr": "",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 53.2340856,
+        "longitude": 6.5393234,
+        "canPickup": true,
+        "canDropoff": true,
+        "openingstijden": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.588066,
+          53.2462457
+        ]
+      },
+      "properties": {
+        "type": "pakketpunt",
+        "locatieNaam": "Budbee",
+        "straatNaam": "Stoepemaheerd",
+        "straatNr": "21",
+        "vervoerder": "Budbee",
+        "puntType": "automaat",
+        "bezettingsgraad": 50,
+        "latitude": 53.2462457,
+        "longitude": 6.588066,
         "canPickup": true,
         "canDropoff": true,
         "openingstijden": null
